@@ -1,0 +1,47 @@
+[
+    {
+        "question": "Какой тег обозначает основной заголовок страницы?",
+        "options": [
+            "<p>",
+            "<h1>",
+            "<main>"
+        ],
+        "correctIndex": 1
+    },
+    {
+        "question": "Какой селектор CSS выбирает элементы с классом card?",
+        "options": [
+            "#card",
+            ".card",
+            "card"
+        ],
+        "correctIndex": 1
+    },
+    {
+        "question": "Какой метод JavaScript создаёт новый HTML-элемент?",
+        "options": [
+            "querySelector()",
+            "append()",
+            "createElement()"
+        ],
+        "correctIndex": 2
+    },
+    {
+        "question": "Какой метод отменяет стандартное действие события?",
+        "options": [
+            "preventDefault()",
+            "addEventListener()",
+            "remove()"
+        ],
+        "correctIndex": 0
+    },
+    {
+        "question": "Какое CSS-свойство задаёт колонки в Grid?",
+        "options": [
+            "grid-template-columns",
+            "flex-direction",
+            "text-align"
+        ],
+        "correctIndex": 0
+    }
+]

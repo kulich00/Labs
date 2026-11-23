@@ -1,0 +1,67 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 1rem;
+    background: #f5f5f5;
+    color: #222;
+    font: 1rem/1.5 Arial, sans-serif;
+}
+
+main {
+    max-width: 36rem;
+    margin: 1rem auto;
+    padding: 1rem;
+    border: 1px solid #ccc;
+    background: #fff;
+}
+
+h1, h2 {
+    margin: 0 0 0.75rem;
+}
+
+h1 {
+    font-size: 1.5rem;
+}
+
+h2 {
+    font-size: 1.25rem;
+}
+
+progress {
+    display: block;
+    width: 100%;
+    margin: 0.25rem 0 1rem;
+    accent-color: #245c93;
+}
+
+fieldset {
+    min-width: 0;
+    margin: 0 0 0.75rem;
+    padding: 0.5rem 0.75rem;
+    border: 1px solid #ccc;
+}
+
+legend {
+    font-weight: bold;
+}
+
+fieldset label {
+    display: flex;
+    align-items: baseline;
+    gap: 0.5rem;
+    padding: 0.25rem 0;
+    cursor: pointer;
+}
+
+fieldset input {
+    margin: 0;
+}
+
+button {
+    padding: 0.35rem 0.65rem;
+    font: inherit;
+    cursor: pointer;
+}

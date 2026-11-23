@@ -1,3 +1,14 @@
+p {
+  color: red;
+}
+
+.location {
+  color: green;
+}
+
+aside p.location {
+  color: blue;
+}
 
 body {
   min-height: 100vh;
