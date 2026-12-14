@@ -69,7 +69,7 @@ form.addEventListener('submit', event => {
 
     if (!text) {
         input.value = '';
-        input.reportValidity();
+        input.reportValidity(); 
         return;
     }
 

@@ -1,6 +1,7 @@
 const form = document.querySelector('#quiz-form');
 const card = document.querySelector('#question-card');
 const nextButton = document.querySelector('#next-button');
+const submitError = document.querySelector('#submit-error');
 const status = document.querySelector('#load-status');
 const progress = document.querySelector('#progress');
 const progressLabel = document.querySelector('#progress-label');
@@ -10,12 +11,12 @@ const scoreText = document.querySelector('#score');
 const restartButton = document.querySelector('#restart-button');
 
 let questions = [];
-let currentIndex = 0;
-let score = 0;
+let answers = [];
+let practiceMode = false;
 
 async function loadQuestions() {
     try {
-        const response = await fetch('questions.json');
+        const response = await fetch('/api/questions');
         if (!response.ok) {
             throw new Error('HTTP ' + response.status);
         }
@@ -28,11 +29,11 @@ async function loadQuestions() {
         questions = data;
         status.hidden = true;
     } catch {
+        practiceMode = true;
         status.textContent = 'Не удалось загрузить вопросы. Доступен пробный вопрос.';
         questions = [{
             question: 'Какой тег используется для ссылки?',
             options: ['<a>', '<img>', '<ul>'],
-            correctIndex: 0,
         }];
     }
 
@@ -42,18 +43,17 @@ async function loadQuestions() {
 function isValidQuestion(item) {
     return item && typeof item.question === 'string'
         && Array.isArray(item.options) && item.options.length >= 2
-        && item.options.every(option => typeof option === 'string')
-        && Number.isInteger(item.correctIndex)
-        && item.correctIndex >= 0 && item.correctIndex < item.options.length;
+        && item.options.every(option => typeof option === 'string');
 }
 
 function updateProgress() {
     progress.max = questions.length;
-    progress.value = currentIndex;
-    progressLabel.textContent = `Отвечено: ${currentIndex} из ${questions.length}`;
+    progress.value = answers.length;
+    progressLabel.textContent = `Отвечено: ${answers.length} из ${questions.length}`;
 }
 
 function renderQuestion() {
+    const currentIndex = answers.length;
     const current = questions[currentIndex];
     const fieldset = document.createElement('fieldset');
     const legend = document.createElement('legend');
@@ -79,33 +79,63 @@ function renderQuestion() {
 }
 
 function startQuiz() {
-    currentIndex = 0;
-    score = 0;
+    answers = [];
+    submitError.hidden = true;
     result.hidden = true;
     form.hidden = false;
     updateProgress();
     return renderQuestion();
 }
 
-form.addEventListener('submit', event => {
-    event.preventDefault();
-    const selected = form.querySelector('input[name="answer"]:checked');
-    if (!selected) return;
-
-    if (Number(selected.value) === questions[currentIndex].correctIndex) {
-        score += 1;
+async function checkAnswers(choices) {
+    if (practiceMode) {
+        return { score: choices[0] === 0 ? 1 : 0, total: 1 };
     }
 
-    currentIndex += 1;
-    updateProgress();
+    const response = await fetch('/api/result', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ answers: choices }),
+    });
+    if (!response.ok) {
+        throw new Error('HTTP ' + response.status);
+    }
+    return response.json();
+}
 
-    if (currentIndex < questions.length) {
+form.addEventListener('submit', async event => {
+    event.preventDefault();
+    const selected = form.querySelector('input[name="answer"]:checked');
+    if (!selected || nextButton.disabled || form.hidden) return;
+
+    const choices = [...answers, Number(selected.value)];
+    if (choices.length < questions.length) {
+        answers = choices;
+        updateProgress();
         renderQuestion().focus();
-    } else {
+        return;
+    }
+
+    const fieldset = card.querySelector('fieldset');
+    nextButton.disabled = true;
+    fieldset.disabled = true;
+    submitError.hidden = true;
+
+    try {
+        const { score, total } = await checkAnswers(choices);
+        answers = choices;
+        updateProgress();
         form.hidden = true;
         result.hidden = false;
-        scoreText.textContent = `Правильных ответов: ${score} из ${questions.length}.`;
+        scoreText.textContent = `Правильных ответов: ${score} из ${total}.`;
         resultTitle.focus();
+    } catch {
+        submitError.textContent = 'Не удалось получить результат. Повторите попытку.';
+        submitError.hidden = false;
+    } finally {
+        nextButton.disabled = false;
+        fieldset.disabled = false;
+        if (!form.hidden) nextButton.focus();
     }
 });
 

@@ -17,10 +17,11 @@ func main() {
 	http.HandleFunc("GET /script.js", func(w http.ResponseWriter, r *http.Request) {
 		http.ServeFile(w, r, "script.js")
 	})
-	http.HandleFunc("GET /questions.json", func(w http.ResponseWriter, r *http.Request) {
-		w.Header().Set("Content-Type", "application/json")
-		http.ServeFile(w, r, "questions.json")
-	})
+	questions, err := loadQuestions("questions.json")
+	if err != nil {
+		log.Printf("Не удалось загрузить вопросы: %v", err)
+	}
+	registerQuiz(http.DefaultServeMux, questions)
 
 	log.Printf("Сервер запущен: http://%s", addr)
 	log.Fatal(http.ListenAndServe(addr, nil))

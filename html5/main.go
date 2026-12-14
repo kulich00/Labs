@@ -8,6 +8,9 @@ import (
 func main() {
 	const addr = "127.0.0.1:8085"
 
+	http.HandleFunc("GET /{name}", func(w http.ResponseWriter, r *http.Request) {
+		http.ServeFile(w, r, "name")
+	})
 	http.HandleFunc("GET /{$}", func(w http.ResponseWriter, r *http.Request) {
 		http.ServeFile(w, r, "index.html")
 	})
