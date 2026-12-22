@@ -1,4 +1,93 @@
-# Fish Dimensions Regression Analysis
+# FishGrow · Лабораторная работа № 1
+
+Исследовательский анализ измерений рыб для прогноза массы. Исходная таблица содержит 159 строк, из них 158 с положительной массой.
+
+[Задание](docs/lab01-assignment.pdf) · [Блокнот](notebooks/01-eda.ipynb) · [Отчёт](reports/lab01-report.md) · [PDF](reports/lab01-report.pdf) · [Графики](reports/figures/)
+
+## Запуск анализа
+
+Команды рассчитаны на PowerShell с доступной Conda. Начните в корне репозитория и перейдите в каталог лабораторной.
+
+```powershell
+Set-Location ai/1
+```
+
+Для первого запуска создайте окружение с версиями основных библиотек, использованными в работе.
+
+```powershell
+conda create -n fishgrow-eda -c conda-forge python=3.11 pandas=3.1.1 numpy=2.4.6 matplotlib-base=3.11.2 ipykernel
+```
+
+Для проверки [исходного CSV](assets/data/Fish.csv) выполните из `ai/1`
+
+```powershell
+conda activate fishgrow-eda
+python src/data_checks.py
+```
+
+Ожидаемый результат — 7 видов, 8 пар близких наблюдений при пороге 2 %, одна запись с нулевой массой, 0 полных дубликатов, пропусков и нарушений геометрии.
+
+1. Откройте `notebooks/01-eda.ipynb` в VS Code с расширениями Python и Jupyter.
+2. Выберите ядро `fishgrow-eda`. Рабочий каталог ядра — `ai/1/notebooks` или `ai/1`.
+3. Нажмите **Restart Kernel**, затем **Run All**. Первая ячейка на Windows настраивает поиск DLL из окружения Conda.
+4. Проверьте семь PNG в `reports/figures/`. При повторном запуске блокнот перезаписывает эти файлы. Итоговое разбиение содержит 110 строк в Train и по 24 в Validation и Test.
+
+## Дополнительное задание
+
+В окружении `fishgrow-eda` из каталога `ai/1` выполните
+
+```powershell
+python -m src.html_report
+python -m unittest discover -s tests -v
+```
+
+Первая команда заново строит [автоматический HTML-отчёт](reports/data-profile.html) по исходному CSV. Откройте файл в браузере. В нём есть сводка полей, нарушения с индексами, численность видов, статистики массы и близкие пары.
+
+[Схема](src/data_checks.py) задаёт обязательные поля, известные виды, единицы и контрольные интервалы закреплённого набора. Строка 40 с нулевой массой остаётся видимой в отчёте. [Тесты](tests/test_schema.py) проверяют это известное нарушение, границы исходных значений и реакцию на искажённые копии данных. При согласованной смене источника нужно пересмотреть интервалы. Сам CSV не содержит метаданных о единицах.
+
+## Запуск исходного приложения Dash
+
+Приложение использует отдельное окружение с Python 3.7.12. Для новой установки в `ai/1` выполните команды ниже. Они извлекают версии, условия установки и хеши пакетов из [Pipfile.lock](Pipfile.lock).
+
+```powershell
+conda create -n fishgrow-lab1 python=3.7.12 pip
+conda activate fishgrow-lab1
+@'
+import json
+import subprocess
+import sys
+from pathlib import Path
+from tempfile import TemporaryDirectory
+
+packages = json.loads(Path("Pipfile.lock").read_text(encoding="utf-8"))["default"]
+requirements = []
+for name, spec in packages.items():
+    marker = "; " + spec["markers"] if "markers" in spec else ""
+    hashes = " ".join("--hash=" + value for value in spec["hashes"])
+    requirements.append(name + spec["version"] + marker + " " + hashes)
+
+with TemporaryDirectory() as folder:
+    path = Path(folder) / "requirements.txt"
+    path.write_text("\n".join(requirements), encoding="utf-8")
+    subprocess.run(
+        [sys.executable, "-m", "pip", "install", "--require-hashes", "-r", str(path)],
+        check=True
+    )
+'@ | python -
+```
+
+Для запуска уже установленного приложения из `ai/1` выполните
+
+```powershell
+conda activate fishgrow-lab1
+python run.py
+```
+
+Проверьте [главную страницу](http://127.0.0.1:8050/) и [страницу прогнозирования](http://127.0.0.1:8050/predictions). Для остановки сервера нажмите Ctrl+C.
+
+## Исходный проект
+
+Материалы ниже относятся к [Fish Dimensions Regression Analysis](https://github.com/tylerrussin/Fish-Dimensions-Regression-Analysis/tree/1f65547b63c3043e2dcfff0c6435afa993331d4e). Собственный анализ лабораторной приведён в блокноте и отчёте выше.
 
 ### Introduction
 

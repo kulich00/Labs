@@ -21,7 +21,6 @@ export function useTodoList() {
 
     const remaining = computed(() => tasks.value.filter(task => !task.done).length);
 
-    // deep отслеживает и изменения полей внутри каждой задачи.
     watch(tasks, updated => {
         try {
             localStorage.setItem(storageKey, JSON.stringify(updated));
