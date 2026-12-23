@@ -1,0 +1,91 @@
+{
+  "name": "RuBERT",
+  "device": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "config": {
+    "seed": 42,
+    "batch": 8,
+    "epochs": 6,
+    "max_length": 96,
+    "weight_decay": 0.01,
+    "select": "strict_micro_f1",
+    "bootstrap": 2000,
+    "models": {
+      "SciBERT": {
+        "repo": "allenai/scibert_scivocab_uncased",
+        "revision": "24f92d32b1bfb0bcaf9ab193ff3ad01e87732fc1",
+        "files": [
+          "config.json",
+          "vocab.txt",
+          "pytorch_model.bin"
+        ],
+        "lr": 4e-05
+      },
+      "RuBERT": {
+        "repo": "cointegrated/rubert-tiny2",
+        "revision": "e8ed3b0c8bbf4fb6984c3de043bf7d2f4e5969ae",
+        "files": [
+          "config.json",
+          "vocab.txt",
+          "tokenizer.json",
+          "tokenizer_config.json",
+          "special_tokens_map.json",
+          "model.safetensors"
+        ],
+        "lr": 7e-05
+      }
+    }
+  },
+  "train_windows": 330,
+  "valid_windows": 75,
+  "best_epoch": 4,
+  "history": [
+    {
+      "epoch": 1,
+      "loss": 1.5029941598574321,
+      "precision": 0.13496932515337423,
+      "recall": 0.14666666666666667,
+      "f1": 0.14057507987220447,
+      "seconds": 1.8551693999907002
+    },
+    {
+      "epoch": 2,
+      "loss": 0.46203573207770077,
+      "precision": 0.8327974276527331,
+      "recall": 0.8633333333333333,
+      "f1": 0.8477905073649754,
+      "seconds": 1.374446599977091
+    },
+    {
+      "epoch": 3,
+      "loss": 0.14910129759283292,
+      "precision": 0.9641693811074918,
+      "recall": 0.9866666666666667,
+      "f1": 0.9752883031301482,
+      "seconds": 1.3446563999168575
+    },
+    {
+      "epoch": 4,
+      "loss": 0.06531397350842044,
+      "precision": 0.9675324675324676,
+      "recall": 0.9933333333333333,
+      "f1": 0.9802631578947368,
+      "seconds": 1.3778919999022037
+    },
+    {
+      "epoch": 5,
+      "loss": 0.0362199509427661,
+      "precision": 0.9614147909967846,
+      "recall": 0.9966666666666667,
+      "f1": 0.9787234042553191,
+      "seconds": 1.5614442999940366
+    },
+    {
+      "epoch": 6,
+      "loss": 0.02632185113838031,
+      "precision": 0.9614147909967846,
+      "recall": 0.9966666666666667,
+      "f1": 0.9787234042553191,
+      "seconds": 1.546687399968505
+    }
+  ]
+}

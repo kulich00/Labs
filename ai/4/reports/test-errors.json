@@ -1,0 +1,2369 @@
+[
+  {
+    "id": "S0434",
+    "model": "Regex",
+    "reason": "FN",
+    "gold": [
+      97,
+      106,
+      "МЕСТО"
+    ],
+    "predicted": null
+  },
+  {
+    "id": "S0434",
+    "model": "Regex",
+    "reason": "FN",
+    "gold": [
+      113,
+      123,
+      "ДАТА"
+    ],
+    "predicted": null
+  },
+  {
+    "id": "S0435",
+    "model": "Regex",
+    "reason": "FN",
+    "gold": [
+      71,
+      89,
+      "МЕСТО"
+    ],
+    "predicted": null
+  },
+  {
+    "id": "S0435",
+    "model": "Regex",
+    "reason": "FN",
+    "gold": [
+      96,
+      109,
+      "ДАТА"
+    ],
+    "predicted": null
+  },
+  {
+    "id": "S0436",
+    "model": "Regex",
+    "reason": "FN",
+    "gold": [
+      52,
+      62,
+      "ИДЕНТИФИКАТОР"
+    ],
+    "predicted": null
+  },
+  {
+    "id": "S0436",
+    "model": "Regex",
+    "reason": "FN",
+    "gold": [
+      70,
+      81,
+      "МЕСТО"
+    ],
+    "predicted": null
+  },
+  {
+    "id": "S0436",
+    "model": "Regex",
+    "reason": "FN",
+    "gold": [
+      88,
+      98,
+      "ДАТА"
+    ],
+    "predicted": null
+  },
+  {
+    "id": "S0437",
+    "model": "Regex",
+    "reason": "FN",
+    "gold": [
+      55,
+      71,
+      "ТЕЛЕФОН"
+    ],
+    "predicted": null
+  },
+  {
+    "id": "S0437",
+    "model": "Regex",
+    "reason": "FN",
+    "gold": [
+      79,
+      87,
+      "ИДЕНТИФИКАТОР"
+    ],
+    "predicted": null
+  },
+  {
+    "id": "S0437",
+    "model": "Regex",
+    "reason": "FN",
+    "gold": [
+      95,
+      113,
+      "МЕСТО"
+    ],
+    "predicted": null
+  },
+  {
+    "id": "S0437",
+    "model": "Regex",
+    "reason": "FN",
+    "gold": [
+      120,
+      130,
+      "ДАТА"
+    ],
+    "predicted": null
+  },
+  {
+    "id": "S0438",
+    "model": "Regex",
+    "reason": "FN",
+    "gold": [
+      74,
+      85,
+      "МЕСТО"
+    ],
+    "predicted": null
+  },
+  {
+    "id": "S0438",
+    "model": "Regex",
+    "reason": "FN",
+    "gold": [
+      92,
+      105,
+      "ДАТА"
+    ],
+    "predicted": null
+  },
+  {
+    "id": "S0439",
+    "model": "Regex",
+    "reason": "FN",
+    "gold": [
+      71,
+      85,
+      "МЕСТО"
+    ],
+    "predicted": null
+  },
+  {
+    "id": "S0439",
+    "model": "Regex",
+    "reason": "FN",
+    "gold": [
+      92,
+      102,
+      "ДАТА"
+    ],
+    "predicted": null
+  },
+  {
+    "id": "S0440",
+    "model": "Regex",
+    "reason": "FN",
+    "gold": [
+      75,
+      85,
+      "ИДЕНТИФИКАТОР"
+    ],
+    "predicted": null
+  },
+  {
+    "id": "S0440",
+    "model": "Regex",
+    "reason": "FN",
+    "gold": [
+      93,
+      102,
+      "МЕСТО"
+    ],
+    "predicted": null
+  },
+  {
+    "id": "S0440",
+    "model": "Regex",
+    "reason": "FN",
+    "gold": [
+      109,
+      119,
+      "ДАТА"
+    ],
+    "predicted": null
+  },
+  {
+    "id": "S0441",
+    "model": "Regex",
+    "reason": "FN",
+    "gold": [
+      32,
+      48,
+      "ТЕЛЕФОН"
+    ],
+    "predicted": null
+  },
+  {
+    "id": "S0441",
+    "model": "Regex",
+    "reason": "FN",
+    "gold": [
+      56,
+      64,
+      "ИДЕНТИФИКАТОР"
+    ],
+    "predicted": null
+  },
+  {
+    "id": "S0441",
+    "model": "Regex",
+    "reason": "FN",
+    "gold": [
+      72,
+      81,
+      "МЕСТО"
+    ],
+    "predicted": null
+  },
+  {
+    "id": "S0441",
+    "model": "Regex",
+    "reason": "FN",
+    "gold": [
+      88,
+      102,
+      "ДАТА"
+    ],
+    "predicted": null
+  },
+  {
+    "id": "S0442",
+    "model": "Regex",
+    "reason": "FN",
+    "gold": [
+      74,
+      83,
+      "МЕСТО"
+    ],
+    "predicted": null
+  },
+  {
+    "id": "S0442",
+    "model": "Regex",
+    "reason": "FN",
+    "gold": [
+      90,
+      100,
+      "ДАТА"
+    ],
+    "predicted": null
+  },
+  {
+    "id": "S0443",
+    "model": "Regex",
+    "reason": "FN",
+    "gold": [
+      94,
+      103,
+      "МЕСТО"
+    ],
+    "predicted": null
+  },
+  {
+    "id": "S0443",
+    "model": "Regex",
+    "reason": "FN",
+    "gold": [
+      110,
+      120,
+      "ДАТА"
+    ],
+    "predicted": null
+  },
+  {
+    "id": "S0444",
+    "model": "Regex",
+    "reason": "FN",
+    "gold": [
+      52,
+      62,
+      "ИДЕНТИФИКАТОР"
+    ],
+    "predicted": null
+  },
+  {
+    "id": "S0444",
+    "model": "Regex",
+    "reason": "FN",
+    "gold": [
+      70,
+      84,
+      "МЕСТО"
+    ],
+    "predicted": null
+  },
+  {
+    "id": "S0444",
+    "model": "Regex",
+    "reason": "FN",
+    "gold": [
+      91,
+      105,
+      "ДАТА"
+    ],
+    "predicted": null
+  },
+  {
+    "id": "S0445",
+    "model": "Regex",
+    "reason": "FN",
+    "gold": [
+      682,
+      698,
+      "ТЕЛЕФОН"
+    ],
+    "predicted": null
+  },
+  {
+    "id": "S0445",
+    "model": "Regex",
+    "reason": "FN",
+    "gold": [
+      706,
+      714,
+      "ИДЕНТИФИКАТОР"
+    ],
+    "predicted": null
+  },
+  {
+    "id": "S0445",
+    "model": "Regex",
+    "reason": "FN",
+    "gold": [
+      722,
+      731,
+      "МЕСТО"
+    ],
+    "predicted": null
+  },
+  {
+    "id": "S0445",
+    "model": "Regex",
+    "reason": "FN",
+    "gold": [
+      738,
+      748,
+      "ДАТА"
+    ],
+    "predicted": null
+  },
+  {
+    "id": "S0112",
+    "model": "Regex",
+    "reason": "FN",
+    "gold": [
+      35,
+      45,
+      "ДАТА"
+    ],
+    "predicted": null
+  },
+  {
+    "id": "S0112",
+    "model": "Regex",
+    "reason": "FN",
+    "gold": [
+      56,
+      83,
+      "ИМЯ"
+    ],
+    "predicted": null
+  },
+  {
+    "id": "S0112",
+    "model": "Regex",
+    "reason": "FN",
+    "gold": [
+      96,
+      105,
+      "МЕСТО"
+    ],
+    "predicted": null
+  },
+  {
+    "id": "S0113",
+    "model": "Regex",
+    "reason": "FN",
+    "gold": [
+      12,
+      25,
+      "ДАТА"
+    ],
+    "predicted": null
+  },
+  {
+    "id": "S0113",
+    "model": "Regex",
+    "reason": "FN",
+    "gold": [
+      36,
+      54,
+      "ИМЯ"
+    ],
+    "predicted": null
+  },
+  {
+    "id": "S0113",
+    "model": "Regex",
+    "reason": "FN",
+    "gold": [
+      67,
+      85,
+      "МЕСТО"
+    ],
+    "predicted": null
+  },
+  {
+    "id": "S0114",
+    "model": "Regex",
+    "reason": "FN",
+    "gold": [
+      12,
+      22,
+      "ДАТА"
+    ],
+    "predicted": null
+  },
+  {
+    "id": "S0114",
+    "model": "Regex",
+    "reason": "FN",
+    "gold": [
+      33,
+      50,
+      "ИМЯ"
+    ],
+    "predicted": null
+  },
+  {
+    "id": "S0114",
+    "model": "Regex",
+    "reason": "FN",
+    "gold": [
+      63,
+      77,
+      "МЕСТО"
+    ],
+    "predicted": null
+  },
+  {
+    "id": "S0114",
+    "model": "Regex",
+    "reason": "FN",
+    "gold": [
+      90,
+      100,
+      "ИДЕНТИФИКАТОР"
+    ],
+    "predicted": null
+  },
+  {
+    "id": "S0115",
+    "model": "Regex",
+    "reason": "FN",
+    "gold": [
+      35,
+      45,
+      "ДАТА"
+    ],
+    "predicted": null
+  },
+  {
+    "id": "S0115",
+    "model": "Regex",
+    "reason": "FN",
+    "gold": [
+      56,
+      82,
+      "ИМЯ"
+    ],
+    "predicted": null
+  },
+  {
+    "id": "S0115",
+    "model": "Regex",
+    "reason": "FN",
+    "gold": [
+      95,
+      109,
+      "МЕСТО"
+    ],
+    "predicted": null
+  },
+  {
+    "id": "S0115",
+    "model": "Regex",
+    "reason": "FN",
+    "gold": [
+      122,
+      130,
+      "ИДЕНТИФИКАТОР"
+    ],
+    "predicted": null
+  },
+  {
+    "id": "S0116",
+    "model": "Regex",
+    "reason": "FN",
+    "gold": [
+      12,
+      25,
+      "ДАТА"
+    ],
+    "predicted": null
+  },
+  {
+    "id": "S0116",
+    "model": "Regex",
+    "reason": "FN",
+    "gold": [
+      36,
+      54,
+      "ИМЯ"
+    ],
+    "predicted": null
+  },
+  {
+    "id": "S0116",
+    "model": "Regex",
+    "reason": "FN",
+    "gold": [
+      67,
+      85,
+      "МЕСТО"
+    ],
+    "predicted": null
+  },
+  {
+    "id": "S0117",
+    "model": "Regex",
+    "reason": "FN",
+    "gold": [
+      12,
+      22,
+      "ДАТА"
+    ],
+    "predicted": null
+  },
+  {
+    "id": "S0117",
+    "model": "Regex",
+    "reason": "FN",
+    "gold": [
+      33,
+      51,
+      "ИМЯ"
+    ],
+    "predicted": null
+  },
+  {
+    "id": "S0117",
+    "model": "Regex",
+    "reason": "FN",
+    "gold": [
+      64,
+      82,
+      "МЕСТО"
+    ],
+    "predicted": null
+  },
+  {
+    "id": "S0118",
+    "model": "Regex",
+    "reason": "FN",
+    "gold": [
+      35,
+      45,
+      "ДАТА"
+    ],
+    "predicted": null
+  },
+  {
+    "id": "S0118",
+    "model": "Regex",
+    "reason": "FN",
+    "gold": [
+      56,
+      80,
+      "ИМЯ"
+    ],
+    "predicted": null
+  },
+  {
+    "id": "S0118",
+    "model": "Regex",
+    "reason": "FN",
+    "gold": [
+      93,
+      104,
+      "МЕСТО"
+    ],
+    "predicted": null
+  },
+  {
+    "id": "S0118",
+    "model": "Regex",
+    "reason": "FN",
+    "gold": [
+      117,
+      127,
+      "ИДЕНТИФИКАТОР"
+    ],
+    "predicted": null
+  },
+  {
+    "id": "S0119",
+    "model": "Regex",
+    "reason": "FN",
+    "gold": [
+      12,
+      26,
+      "ДАТА"
+    ],
+    "predicted": null
+  },
+  {
+    "id": "S0119",
+    "model": "Regex",
+    "reason": "FN",
+    "gold": [
+      37,
+      59,
+      "ИМЯ"
+    ],
+    "predicted": null
+  },
+  {
+    "id": "S0119",
+    "model": "Regex",
+    "reason": "FN",
+    "gold": [
+      72,
+      90,
+      "МЕСТО"
+    ],
+    "predicted": null
+  },
+  {
+    "id": "S0119",
+    "model": "Regex",
+    "reason": "FN",
+    "gold": [
+      103,
+      111,
+      "ИДЕНТИФИКАТОР"
+    ],
+    "predicted": null
+  },
+  {
+    "id": "S0120",
+    "model": "Regex",
+    "reason": "FN",
+    "gold": [
+      12,
+      22,
+      "ДАТА"
+    ],
+    "predicted": null
+  },
+  {
+    "id": "S0120",
+    "model": "Regex",
+    "reason": "FN",
+    "gold": [
+      33,
+      53,
+      "ИМЯ"
+    ],
+    "predicted": null
+  },
+  {
+    "id": "S0120",
+    "model": "Regex",
+    "reason": "FN",
+    "gold": [
+      66,
+      77,
+      "МЕСТО"
+    ],
+    "predicted": null
+  },
+  {
+    "id": "S0121",
+    "model": "Regex",
+    "reason": "FN",
+    "gold": [
+      35,
+      45,
+      "ДАТА"
+    ],
+    "predicted": null
+  },
+  {
+    "id": "S0121",
+    "model": "Regex",
+    "reason": "FN",
+    "gold": [
+      56,
+      80,
+      "ИМЯ"
+    ],
+    "predicted": null
+  },
+  {
+    "id": "S0121",
+    "model": "Regex",
+    "reason": "FN",
+    "gold": [
+      93,
+      102,
+      "МЕСТО"
+    ],
+    "predicted": null
+  },
+  {
+    "id": "S0122",
+    "model": "Regex",
+    "reason": "FN",
+    "gold": [
+      12,
+      26,
+      "ДАТА"
+    ],
+    "predicted": null
+  },
+  {
+    "id": "S0122",
+    "model": "Regex",
+    "reason": "FN",
+    "gold": [
+      37,
+      54,
+      "ИМЯ"
+    ],
+    "predicted": null
+  },
+  {
+    "id": "S0122",
+    "model": "Regex",
+    "reason": "FN",
+    "gold": [
+      67,
+      78,
+      "МЕСТО"
+    ],
+    "predicted": null
+  },
+  {
+    "id": "S0122",
+    "model": "Regex",
+    "reason": "FN",
+    "gold": [
+      91,
+      101,
+      "ИДЕНТИФИКАТОР"
+    ],
+    "predicted": null
+  },
+  {
+    "id": "S0123",
+    "model": "Regex",
+    "reason": "FN",
+    "gold": [
+      662,
+      672,
+      "ДАТА"
+    ],
+    "predicted": null
+  },
+  {
+    "id": "S0123",
+    "model": "Regex",
+    "reason": "FN",
+    "gold": [
+      683,
+      703,
+      "ИМЯ"
+    ],
+    "predicted": null
+  },
+  {
+    "id": "S0123",
+    "model": "Regex",
+    "reason": "FN",
+    "gold": [
+      716,
+      727,
+      "МЕСТО"
+    ],
+    "predicted": null
+  },
+  {
+    "id": "S0123",
+    "model": "Regex",
+    "reason": "FN",
+    "gold": [
+      740,
+      748,
+      "ИДЕНТИФИКАТОР"
+    ],
+    "predicted": null
+  },
+  {
+    "id": "S0322",
+    "model": "Regex",
+    "reason": "FN",
+    "gold": [
+      27,
+      51,
+      "ИМЯ"
+    ],
+    "predicted": null
+  },
+  {
+    "id": "S0322",
+    "model": "Regex",
+    "reason": "FN",
+    "gold": [
+      82,
+      98,
+      "ОРГАНИЗАЦИЯ"
+    ],
+    "predicted": null
+  },
+  {
+    "id": "S0322",
+    "model": "Regex",
+    "reason": "FN",
+    "gold": [
+      100,
+      114,
+      "МЕСТО"
+    ],
+    "predicted": null
+  },
+  {
+    "id": "S0323",
+    "model": "Regex",
+    "reason": "FN",
+    "gold": [
+      4,
+      22,
+      "ИМЯ"
+    ],
+    "predicted": null
+  },
+  {
+    "id": "S0323",
+    "model": "Regex",
+    "reason": "FN",
+    "gold": [
+      53,
+      69,
+      "ОРГАНИЗАЦИЯ"
+    ],
+    "predicted": null
+  },
+  {
+    "id": "S0323",
+    "model": "Regex",
+    "reason": "FN",
+    "gold": [
+      71,
+      80,
+      "МЕСТО"
+    ],
+    "predicted": null
+  },
+  {
+    "id": "S0324",
+    "model": "Regex",
+    "reason": "FN",
+    "gold": [
+      4,
+      22,
+      "ИМЯ"
+    ],
+    "predicted": null
+  },
+  {
+    "id": "S0324",
+    "model": "Regex",
+    "reason": "FN",
+    "gold": [
+      53,
+      72,
+      "ОРГАНИЗАЦИЯ"
+    ],
+    "predicted": null
+  },
+  {
+    "id": "S0324",
+    "model": "Regex",
+    "reason": "FN",
+    "gold": [
+      74,
+      85,
+      "МЕСТО"
+    ],
+    "predicted": null
+  },
+  {
+    "id": "S0325",
+    "model": "Regex",
+    "reason": "FN",
+    "gold": [
+      27,
+      53,
+      "ИМЯ"
+    ],
+    "predicted": null
+  },
+  {
+    "id": "S0325",
+    "model": "Regex",
+    "reason": "FN",
+    "gold": [
+      84,
+      103,
+      "ОРГАНИЗАЦИЯ"
+    ],
+    "predicted": null
+  },
+  {
+    "id": "S0325",
+    "model": "Regex",
+    "reason": "FN",
+    "gold": [
+      105,
+      114,
+      "МЕСТО"
+    ],
+    "predicted": null
+  },
+  {
+    "id": "S0326",
+    "model": "Regex",
+    "reason": "FN",
+    "gold": [
+      4,
+      23,
+      "ИМЯ"
+    ],
+    "predicted": null
+  },
+  {
+    "id": "S0326",
+    "model": "Regex",
+    "reason": "FN",
+    "gold": [
+      54,
+      74,
+      "ОРГАНИЗАЦИЯ"
+    ],
+    "predicted": null
+  },
+  {
+    "id": "S0326",
+    "model": "Regex",
+    "reason": "FN",
+    "gold": [
+      76,
+      87,
+      "МЕСТО"
+    ],
+    "predicted": null
+  },
+  {
+    "id": "S0327",
+    "model": "Regex",
+    "reason": "FN",
+    "gold": [
+      4,
+      22,
+      "ИМЯ"
+    ],
+    "predicted": null
+  },
+  {
+    "id": "S0327",
+    "model": "Regex",
+    "reason": "FN",
+    "gold": [
+      53,
+      72,
+      "ОРГАНИЗАЦИЯ"
+    ],
+    "predicted": null
+  },
+  {
+    "id": "S0327",
+    "model": "Regex",
+    "reason": "FN",
+    "gold": [
+      74,
+      85,
+      "МЕСТО"
+    ],
+    "predicted": null
+  },
+  {
+    "id": "S0328",
+    "model": "Regex",
+    "reason": "FN",
+    "gold": [
+      27,
+      51,
+      "ИМЯ"
+    ],
+    "predicted": null
+  },
+  {
+    "id": "S0328",
+    "model": "Regex",
+    "reason": "FN",
+    "gold": [
+      82,
+      98,
+      "ОРГАНИЗАЦИЯ"
+    ],
+    "predicted": null
+  },
+  {
+    "id": "S0328",
+    "model": "Regex",
+    "reason": "FN",
+    "gold": [
+      100,
+      114,
+      "МЕСТО"
+    ],
+    "predicted": null
+  },
+  {
+    "id": "S0329",
+    "model": "Regex",
+    "reason": "FN",
+    "gold": [
+      4,
+      26,
+      "ИМЯ"
+    ],
+    "predicted": null
+  },
+  {
+    "id": "S0329",
+    "model": "Regex",
+    "reason": "FN",
+    "gold": [
+      57,
+      76,
+      "ОРГАНИЗАЦИЯ"
+    ],
+    "predicted": null
+  },
+  {
+    "id": "S0329",
+    "model": "Regex",
+    "reason": "FN",
+    "gold": [
+      78,
+      96,
+      "МЕСТО"
+    ],
+    "predicted": null
+  },
+  {
+    "id": "S0330",
+    "model": "Regex",
+    "reason": "FN",
+    "gold": [
+      4,
+      24,
+      "ИМЯ"
+    ],
+    "predicted": null
+  },
+  {
+    "id": "S0330",
+    "model": "Regex",
+    "reason": "FN",
+    "gold": [
+      55,
+      75,
+      "ОРГАНИЗАЦИЯ"
+    ],
+    "predicted": null
+  },
+  {
+    "id": "S0330",
+    "model": "Regex",
+    "reason": "FN",
+    "gold": [
+      77,
+      88,
+      "МЕСТО"
+    ],
+    "predicted": null
+  },
+  {
+    "id": "S0331",
+    "model": "Regex",
+    "reason": "FN",
+    "gold": [
+      27,
+      48,
+      "ИМЯ"
+    ],
+    "predicted": null
+  },
+  {
+    "id": "S0331",
+    "model": "Regex",
+    "reason": "FN",
+    "gold": [
+      79,
+      99,
+      "ОРГАНИЗАЦИЯ"
+    ],
+    "predicted": null
+  },
+  {
+    "id": "S0331",
+    "model": "Regex",
+    "reason": "FN",
+    "gold": [
+      101,
+      112,
+      "МЕСТО"
+    ],
+    "predicted": null
+  },
+  {
+    "id": "S0332",
+    "model": "Regex",
+    "reason": "FN",
+    "gold": [
+      4,
+      20,
+      "ИМЯ"
+    ],
+    "predicted": null
+  },
+  {
+    "id": "S0332",
+    "model": "Regex",
+    "reason": "FN",
+    "gold": [
+      51,
+      67,
+      "ОРГАНИЗАЦИЯ"
+    ],
+    "predicted": null
+  },
+  {
+    "id": "S0332",
+    "model": "Regex",
+    "reason": "FN",
+    "gold": [
+      69,
+      83,
+      "МЕСТО"
+    ],
+    "predicted": null
+  },
+  {
+    "id": "S0333",
+    "model": "Regex",
+    "reason": "FN",
+    "gold": [
+      654,
+      677,
+      "ИМЯ"
+    ],
+    "predicted": null
+  },
+  {
+    "id": "S0333",
+    "model": "Regex",
+    "reason": "FN",
+    "gold": [
+      708,
+      727,
+      "ОРГАНИЗАЦИЯ"
+    ],
+    "predicted": null
+  },
+  {
+    "id": "S0333",
+    "model": "Regex",
+    "reason": "FN",
+    "gold": [
+      729,
+      740,
+      "МЕСТО"
+    ],
+    "predicted": null
+  },
+  {
+    "id": "S0000",
+    "model": "Regex",
+    "reason": "FN",
+    "gold": [
+      40,
+      64,
+      "ИМЯ"
+    ],
+    "predicted": null
+  },
+  {
+    "id": "S0000",
+    "model": "Regex",
+    "reason": "FN",
+    "gold": [
+      66,
+      71,
+      "ВОЗРАСТ"
+    ],
+    "predicted": null
+  },
+  {
+    "id": "S0000",
+    "model": "Regex",
+    "reason": "FN",
+    "gold": [
+      79,
+      89,
+      "ДАТА"
+    ],
+    "predicted": null
+  },
+  {
+    "id": "S0001",
+    "model": "Regex",
+    "reason": "FN",
+    "gold": [
+      17,
+      32,
+      "ИМЯ"
+    ],
+    "predicted": null
+  },
+  {
+    "id": "S0001",
+    "model": "Regex",
+    "reason": "FN",
+    "gold": [
+      34,
+      41,
+      "ВОЗРАСТ"
+    ],
+    "predicted": null
+  },
+  {
+    "id": "S0001",
+    "model": "Regex",
+    "reason": "FN",
+    "gold": [
+      49,
+      62,
+      "ДАТА"
+    ],
+    "predicted": null
+  },
+  {
+    "id": "S0002",
+    "model": "Regex",
+    "reason": "FN",
+    "gold": [
+      17,
+      32,
+      "ИМЯ"
+    ],
+    "predicted": null
+  },
+  {
+    "id": "S0002",
+    "model": "Regex",
+    "reason": "FN",
+    "gold": [
+      34,
+      40,
+      "ВОЗРАСТ"
+    ],
+    "predicted": null
+  },
+  {
+    "id": "S0002",
+    "model": "Regex",
+    "reason": "FN",
+    "gold": [
+      48,
+      58,
+      "ДАТА"
+    ],
+    "predicted": null
+  },
+  {
+    "id": "S0002",
+    "model": "Regex",
+    "reason": "FN",
+    "gold": [
+      88,
+      98,
+      "ИДЕНТИФИКАТОР"
+    ],
+    "predicted": null
+  },
+  {
+    "id": "S0003",
+    "model": "Regex",
+    "reason": "FN",
+    "gold": [
+      40,
+      68,
+      "ИМЯ"
+    ],
+    "predicted": null
+  },
+  {
+    "id": "S0003",
+    "model": "Regex",
+    "reason": "FN",
+    "gold": [
+      70,
+      77,
+      "ВОЗРАСТ"
+    ],
+    "predicted": null
+  },
+  {
+    "id": "S0003",
+    "model": "Regex",
+    "reason": "FN",
+    "gold": [
+      85,
+      95,
+      "ДАТА"
+    ],
+    "predicted": null
+  },
+  {
+    "id": "S0003",
+    "model": "Regex",
+    "reason": "FN",
+    "gold": [
+      105,
+      121,
+      "ТЕЛЕФОН"
+    ],
+    "predicted": null
+  },
+  {
+    "id": "S0003",
+    "model": "Regex",
+    "reason": "FN",
+    "gold": [
+      129,
+      137,
+      "ИДЕНТИФИКАТОР"
+    ],
+    "predicted": null
+  },
+  {
+    "id": "S0004",
+    "model": "Regex",
+    "reason": "FN",
+    "gold": [
+      17,
+      37,
+      "ИМЯ"
+    ],
+    "predicted": null
+  },
+  {
+    "id": "S0004",
+    "model": "Regex",
+    "reason": "FN",
+    "gold": [
+      39,
+      44,
+      "ВОЗРАСТ"
+    ],
+    "predicted": null
+  },
+  {
+    "id": "S0004",
+    "model": "Regex",
+    "reason": "FN",
+    "gold": [
+      52,
+      65,
+      "ДАТА"
+    ],
+    "predicted": null
+  },
+  {
+    "id": "S0005",
+    "model": "Regex",
+    "reason": "FN",
+    "gold": [
+      17,
+      35,
+      "ИМЯ"
+    ],
+    "predicted": null
+  },
+  {
+    "id": "S0005",
+    "model": "Regex",
+    "reason": "FN",
+    "gold": [
+      37,
+      44,
+      "ВОЗРАСТ"
+    ],
+    "predicted": null
+  },
+  {
+    "id": "S0005",
+    "model": "Regex",
+    "reason": "FN",
+    "gold": [
+      52,
+      62,
+      "ДАТА"
+    ],
+    "predicted": null
+  },
+  {
+    "id": "S0006",
+    "model": "Regex",
+    "reason": "FN",
+    "gold": [
+      40,
+      62,
+      "ИМЯ"
+    ],
+    "predicted": null
+  },
+  {
+    "id": "S0006",
+    "model": "Regex",
+    "reason": "FN",
+    "gold": [
+      64,
+      69,
+      "ВОЗРАСТ"
+    ],
+    "predicted": null
+  },
+  {
+    "id": "S0006",
+    "model": "Regex",
+    "reason": "FN",
+    "gold": [
+      77,
+      87,
+      "ДАТА"
+    ],
+    "predicted": null
+  },
+  {
+    "id": "S0006",
+    "model": "Regex",
+    "reason": "FN",
+    "gold": [
+      117,
+      127,
+      "ИДЕНТИФИКАТОР"
+    ],
+    "predicted": null
+  },
+  {
+    "id": "S0007",
+    "model": "Regex",
+    "reason": "FN",
+    "gold": [
+      17,
+      38,
+      "ИМЯ"
+    ],
+    "predicted": null
+  },
+  {
+    "id": "S0007",
+    "model": "Regex",
+    "reason": "FN",
+    "gold": [
+      40,
+      47,
+      "ВОЗРАСТ"
+    ],
+    "predicted": null
+  },
+  {
+    "id": "S0007",
+    "model": "Regex",
+    "reason": "FN",
+    "gold": [
+      55,
+      68,
+      "ДАТА"
+    ],
+    "predicted": null
+  },
+  {
+    "id": "S0007",
+    "model": "Regex",
+    "reason": "FN",
+    "gold": [
+      78,
+      94,
+      "ТЕЛЕФОН"
+    ],
+    "predicted": null
+  },
+  {
+    "id": "S0007",
+    "model": "Regex",
+    "reason": "FN",
+    "gold": [
+      102,
+      110,
+      "ИДЕНТИФИКАТОР"
+    ],
+    "predicted": null
+  },
+  {
+    "id": "S0008",
+    "model": "Regex",
+    "reason": "FN",
+    "gold": [
+      17,
+      36,
+      "ИМЯ"
+    ],
+    "predicted": null
+  },
+  {
+    "id": "S0008",
+    "model": "Regex",
+    "reason": "FN",
+    "gold": [
+      38,
+      45,
+      "ВОЗРАСТ"
+    ],
+    "predicted": null
+  },
+  {
+    "id": "S0008",
+    "model": "Regex",
+    "reason": "FN",
+    "gold": [
+      53,
+      63,
+      "ДАТА"
+    ],
+    "predicted": null
+  },
+  {
+    "id": "S0009",
+    "model": "Regex",
+    "reason": "FN",
+    "gold": [
+      40,
+      64,
+      "ИМЯ"
+    ],
+    "predicted": null
+  },
+  {
+    "id": "S0009",
+    "model": "Regex",
+    "reason": "FN",
+    "gold": [
+      66,
+      73,
+      "ВОЗРАСТ"
+    ],
+    "predicted": null
+  },
+  {
+    "id": "S0009",
+    "model": "Regex",
+    "reason": "FN",
+    "gold": [
+      81,
+      91,
+      "ДАТА"
+    ],
+    "predicted": null
+  },
+  {
+    "id": "S0010",
+    "model": "Regex",
+    "reason": "FN",
+    "gold": [
+      17,
+      35,
+      "ИМЯ"
+    ],
+    "predicted": null
+  },
+  {
+    "id": "S0010",
+    "model": "Regex",
+    "reason": "FN",
+    "gold": [
+      37,
+      44,
+      "ВОЗРАСТ"
+    ],
+    "predicted": null
+  },
+  {
+    "id": "S0010",
+    "model": "Regex",
+    "reason": "FN",
+    "gold": [
+      52,
+      66,
+      "ДАТА"
+    ],
+    "predicted": null
+  },
+  {
+    "id": "S0010",
+    "model": "Regex",
+    "reason": "FN",
+    "gold": [
+      96,
+      106,
+      "ИДЕНТИФИКАТОР"
+    ],
+    "predicted": null
+  },
+  {
+    "id": "S0011",
+    "model": "Regex",
+    "reason": "FN",
+    "gold": [
+      667,
+      689,
+      "ИМЯ"
+    ],
+    "predicted": null
+  },
+  {
+    "id": "S0011",
+    "model": "Regex",
+    "reason": "FN",
+    "gold": [
+      691,
+      696,
+      "ВОЗРАСТ"
+    ],
+    "predicted": null
+  },
+  {
+    "id": "S0011",
+    "model": "Regex",
+    "reason": "FN",
+    "gold": [
+      704,
+      714,
+      "ДАТА"
+    ],
+    "predicted": null
+  },
+  {
+    "id": "S0011",
+    "model": "Regex",
+    "reason": "FN",
+    "gold": [
+      724,
+      740,
+      "ТЕЛЕФОН"
+    ],
+    "predicted": null
+  },
+  {
+    "id": "S0011",
+    "model": "Regex",
+    "reason": "FN",
+    "gold": [
+      748,
+      756,
+      "ИДЕНТИФИКАТОР"
+    ],
+    "predicted": null
+  },
+  {
+    "id": "S0098",
+    "model": "Regex",
+    "reason": "FN",
+    "gold": [
+      36,
+      55,
+      "ОРГАНИЗАЦИЯ"
+    ],
+    "predicted": null
+  },
+  {
+    "id": "S0098",
+    "model": "Regex",
+    "reason": "FN",
+    "gold": [
+      85,
+      103,
+      "МЕСТО"
+    ],
+    "predicted": null
+  },
+  {
+    "id": "S0099",
+    "model": "Regex",
+    "reason": "FN",
+    "gold": [
+      13,
+      33,
+      "ОРГАНИЗАЦИЯ"
+    ],
+    "predicted": null
+  },
+  {
+    "id": "S0099",
+    "model": "Regex",
+    "reason": "FN",
+    "gold": [
+      63,
+      74,
+      "МЕСТО"
+    ],
+    "predicted": null
+  },
+  {
+    "id": "S0100",
+    "model": "Regex",
+    "reason": "FN",
+    "gold": [
+      13,
+      33,
+      "ОРГАНИЗАЦИЯ"
+    ],
+    "predicted": null
+  },
+  {
+    "id": "S0100",
+    "model": "Regex",
+    "reason": "FN",
+    "gold": [
+      47,
+      57,
+      "ИДЕНТИФИКАТОР"
+    ],
+    "predicted": null
+  },
+  {
+    "id": "S0100",
+    "model": "Regex",
+    "reason": "FN",
+    "gold": [
+      65,
+      79,
+      "МЕСТО"
+    ],
+    "predicted": null
+  },
+  {
+    "id": "S0101",
+    "model": "Regex",
+    "reason": "FN",
+    "gold": [
+      36,
+      55,
+      "ОРГАНИЗАЦИЯ"
+    ],
+    "predicted": null
+  },
+  {
+    "id": "S0101",
+    "model": "Regex",
+    "reason": "FN",
+    "gold": [
+      69,
+      77,
+      "ИДЕНТИФИКАТОР"
+    ],
+    "predicted": null
+  },
+  {
+    "id": "S0101",
+    "model": "Regex",
+    "reason": "FN",
+    "gold": [
+      85,
+      94,
+      "МЕСТО"
+    ],
+    "predicted": null
+  },
+  {
+    "id": "S0101",
+    "model": "Regex",
+    "reason": "FN",
+    "gold": [
+      102,
+      118,
+      "ТЕЛЕФОН"
+    ],
+    "predicted": null
+  },
+  {
+    "id": "S0102",
+    "model": "Regex",
+    "reason": "FN",
+    "gold": [
+      13,
+      29,
+      "ОРГАНИЗАЦИЯ"
+    ],
+    "predicted": null
+  },
+  {
+    "id": "S0102",
+    "model": "Regex",
+    "reason": "FN",
+    "gold": [
+      59,
+      73,
+      "МЕСТО"
+    ],
+    "predicted": null
+  },
+  {
+    "id": "S0103",
+    "model": "Regex",
+    "reason": "FN",
+    "gold": [
+      13,
+      29,
+      "ОРГАНИЗАЦИЯ"
+    ],
+    "predicted": null
+  },
+  {
+    "id": "S0103",
+    "model": "Regex",
+    "reason": "FN",
+    "gold": [
+      59,
+      70,
+      "МЕСТО"
+    ],
+    "predicted": null
+  },
+  {
+    "id": "S0104",
+    "model": "Regex",
+    "reason": "FN",
+    "gold": [
+      36,
+      56,
+      "ОРГАНИЗАЦИЯ"
+    ],
+    "predicted": null
+  },
+  {
+    "id": "S0104",
+    "model": "Regex",
+    "reason": "FN",
+    "gold": [
+      70,
+      80,
+      "ИДЕНТИФИКАТОР"
+    ],
+    "predicted": null
+  },
+  {
+    "id": "S0104",
+    "model": "Regex",
+    "reason": "FN",
+    "gold": [
+      88,
+      99,
+      "МЕСТО"
+    ],
+    "predicted": null
+  },
+  {
+    "id": "S0105",
+    "model": "Regex",
+    "reason": "FN",
+    "gold": [
+      13,
+      32,
+      "ОРГАНИЗАЦИЯ"
+    ],
+    "predicted": null
+  },
+  {
+    "id": "S0105",
+    "model": "Regex",
+    "reason": "FN",
+    "gold": [
+      46,
+      54,
+      "ИДЕНТИФИКАТОР"
+    ],
+    "predicted": null
+  },
+  {
+    "id": "S0105",
+    "model": "Regex",
+    "reason": "FN",
+    "gold": [
+      62,
+      71,
+      "МЕСТО"
+    ],
+    "predicted": null
+  },
+  {
+    "id": "S0105",
+    "model": "Regex",
+    "reason": "FN",
+    "gold": [
+      79,
+      95,
+      "ТЕЛЕФОН"
+    ],
+    "predicted": null
+  },
+  {
+    "id": "S0106",
+    "model": "Regex",
+    "reason": "FN",
+    "gold": [
+      13,
+      33,
+      "ОРГАНИЗАЦИЯ"
+    ],
+    "predicted": null
+  },
+  {
+    "id": "S0106",
+    "model": "Regex",
+    "reason": "FN",
+    "gold": [
+      63,
+      74,
+      "МЕСТО"
+    ],
+    "predicted": null
+  },
+  {
+    "id": "S0107",
+    "model": "Regex",
+    "reason": "FN",
+    "gold": [
+      36,
+      52,
+      "ОРГАНИЗАЦИЯ"
+    ],
+    "predicted": null
+  },
+  {
+    "id": "S0107",
+    "model": "Regex",
+    "reason": "FN",
+    "gold": [
+      82,
+      91,
+      "МЕСТО"
+    ],
+    "predicted": null
+  },
+  {
+    "id": "S0108",
+    "model": "Regex",
+    "reason": "FN",
+    "gold": [
+      13,
+      33,
+      "ОРГАНИЗАЦИЯ"
+    ],
+    "predicted": null
+  },
+  {
+    "id": "S0108",
+    "model": "Regex",
+    "reason": "FN",
+    "gold": [
+      47,
+      57,
+      "ИДЕНТИФИКАТОР"
+    ],
+    "predicted": null
+  },
+  {
+    "id": "S0108",
+    "model": "Regex",
+    "reason": "FN",
+    "gold": [
+      65,
+      74,
+      "МЕСТО"
+    ],
+    "predicted": null
+  },
+  {
+    "id": "S0109",
+    "model": "Regex",
+    "reason": "FN",
+    "gold": [
+      663,
+      683,
+      "ОРГАНИЗАЦИЯ"
+    ],
+    "predicted": null
+  },
+  {
+    "id": "S0109",
+    "model": "Regex",
+    "reason": "FN",
+    "gold": [
+      697,
+      705,
+      "ИДЕНТИФИКАТОР"
+    ],
+    "predicted": null
+  },
+  {
+    "id": "S0109",
+    "model": "Regex",
+    "reason": "FN",
+    "gold": [
+      713,
+      724,
+      "МЕСТО"
+    ],
+    "predicted": null
+  },
+  {
+    "id": "S0109",
+    "model": "Regex",
+    "reason": "FN",
+    "gold": [
+      732,
+      748,
+      "ТЕЛЕФОН"
+    ],
+    "predicted": null
+  },
+  {
+    "id": "S0434",
+    "model": "SciBERT",
+    "reason": "FP",
+    "gold": null,
+    "predicted": [
+      38,
+      44,
+      "МЕСТО"
+    ]
+  },
+  {
+    "id": "S0435",
+    "model": "SciBERT",
+    "reason": "FP",
+    "gold": null,
+    "predicted": [
+      15,
+      21,
+      "МЕСТО"
+    ]
+  },
+  {
+    "id": "S0436",
+    "model": "SciBERT",
+    "reason": "FP",
+    "gold": null,
+    "predicted": [
+      15,
+      21,
+      "МЕСТО"
+    ]
+  },
+  {
+    "id": "S0437",
+    "model": "SciBERT",
+    "reason": "FP",
+    "gold": null,
+    "predicted": [
+      38,
+      44,
+      "МЕСТО"
+    ]
+  },
+  {
+    "id": "S0438",
+    "model": "SciBERT",
+    "reason": "FP",
+    "gold": null,
+    "predicted": [
+      15,
+      21,
+      "МЕСТО"
+    ]
+  },
+  {
+    "id": "S0439",
+    "model": "SciBERT",
+    "reason": "FP",
+    "gold": null,
+    "predicted": [
+      15,
+      21,
+      "МЕСТО"
+    ]
+  },
+  {
+    "id": "S0440",
+    "model": "SciBERT",
+    "reason": "FP",
+    "gold": null,
+    "predicted": [
+      38,
+      44,
+      "МЕСТО"
+    ]
+  },
+  {
+    "id": "S0441",
+    "model": "SciBERT",
+    "reason": "FP",
+    "gold": null,
+    "predicted": [
+      15,
+      21,
+      "МЕСТО"
+    ]
+  },
+  {
+    "id": "S0442",
+    "model": "SciBERT",
+    "reason": "FP",
+    "gold": null,
+    "predicted": [
+      15,
+      21,
+      "МЕСТО"
+    ]
+  },
+  {
+    "id": "S0443",
+    "model": "SciBERT",
+    "reason": "FP",
+    "gold": null,
+    "predicted": [
+      38,
+      44,
+      "МЕСТО"
+    ]
+  },
+  {
+    "id": "S0444",
+    "model": "SciBERT",
+    "reason": "FP",
+    "gold": null,
+    "predicted": [
+      15,
+      21,
+      "МЕСТО"
+    ]
+  },
+  {
+    "id": "S0445",
+    "model": "SciBERT",
+    "reason": "FP",
+    "gold": null,
+    "predicted": [
+      665,
+      671,
+      "МЕСТО"
+    ]
+  },
+  {
+    "id": "S0332",
+    "model": "SciBERT",
+    "reason": "boundary",
+    "gold": [
+      4,
+      20,
+      "ИМЯ"
+    ],
+    "predicted": [
+      4,
+      9,
+      "ИМЯ"
+    ]
+  },
+  {
+    "id": "S0333",
+    "model": "SciBERT",
+    "reason": "FN",
+    "gold": [
+      729,
+      740,
+      "МЕСТО"
+    ],
+    "predicted": null
+  },
+  {
+    "id": "S0000",
+    "model": "SciBERT",
+    "reason": "boundary",
+    "gold": [
+      125,
+      133,
+      "ИДЕНТИФИКАТОР"
+    ],
+    "predicted": [
+      127,
+      128,
+      "ИДЕНТИФИКАТОР"
+    ]
+  },
+  {
+    "id": "S0003",
+    "model": "SciBERT",
+    "reason": "boundary",
+    "gold": [
+      129,
+      137,
+      "ИДЕНТИФИКАТОР"
+    ],
+    "predicted": [
+      132,
+      137,
+      "ИДЕНТИФИКАТОР"
+    ]
+  },
+  {
+    "id": "S0004",
+    "model": "SciBERT",
+    "reason": "boundary",
+    "gold": [
+      101,
+      109,
+      "ИДЕНТИФИКАТОР"
+    ],
+    "predicted": [
+      103,
+      109,
+      "ИДЕНТИФИКАТОР"
+    ]
+  },
+  {
+    "id": "S0007",
+    "model": "SciBERT",
+    "reason": "boundary",
+    "gold": [
+      102,
+      110,
+      "ИДЕНТИФИКАТОР"
+    ],
+    "predicted": [
+      105,
+      110,
+      "ИДЕНТИФИКАТОР"
+    ]
+  },
+  {
+    "id": "S0011",
+    "model": "SciBERT",
+    "reason": "boundary",
+    "gold": [
+      704,
+      714,
+      "ДАТА"
+    ],
+    "predicted": [
+      704,
+      709,
+      "ДАТА"
+    ]
+  },
+  {
+    "id": "S0011",
+    "model": "SciBERT",
+    "reason": "FP",
+    "gold": null,
+    "predicted": [
+      709,
+      714,
+      "ТЕЛЕФОН"
+    ]
+  },
+  {
+    "id": "S0322",
+    "model": "RuBERT",
+    "reason": "FP",
+    "gold": null,
+    "predicted": [
+      76,
+      81,
+      "ОРГАНИЗАЦИЯ"
+    ]
+  },
+  {
+    "id": "S0328",
+    "model": "RuBERT",
+    "reason": "FP",
+    "gold": null,
+    "predicted": [
+      76,
+      81,
+      "ОРГАНИЗАЦИЯ"
+    ]
+  },
+  {
+    "id": "S0322",
+    "model": "Hybrid",
+    "reason": "FP",
+    "gold": null,
+    "predicted": [
+      76,
+      81,
+      "ОРГАНИЗАЦИЯ"
+    ]
+  },
+  {
+    "id": "S0328",
+    "model": "Hybrid",
+    "reason": "FP",
+    "gold": null,
+    "predicted": [
+      76,
+      81,
+      "ОРГАНИЗАЦИЯ"
+    ]
+  }
+]

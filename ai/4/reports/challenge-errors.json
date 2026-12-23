@@ -1,0 +1,1738 @@
+[
+  {
+    "id": "C01",
+    "model": "Regex",
+    "reason": "FP",
+    "gold": null,
+    "predicted": [
+      32,
+      40,
+      "ИДЕНТИФИКАТОР"
+    ]
+  },
+  {
+    "id": "C02",
+    "model": "Regex",
+    "reason": "FP",
+    "gold": null,
+    "predicted": [
+      16,
+      24,
+      "ИДЕНТИФИКАТОР"
+    ]
+  },
+  {
+    "id": "C03",
+    "model": "Regex",
+    "reason": "FP",
+    "gold": null,
+    "predicted": [
+      14,
+      29,
+      "ТЕЛЕФОН"
+    ]
+  },
+  {
+    "id": "C12",
+    "model": "Regex",
+    "reason": "FN",
+    "gold": [
+      17,
+      52,
+      "ИМЯ"
+    ],
+    "predicted": null
+  },
+  {
+    "id": "C12",
+    "model": "Regex",
+    "reason": "FN",
+    "gold": [
+      54,
+      72,
+      "ВОЗРАСТ"
+    ],
+    "predicted": null
+  },
+  {
+    "id": "C13",
+    "model": "Regex",
+    "reason": "FN",
+    "gold": [
+      4,
+      24,
+      "ИМЯ"
+    ],
+    "predicted": null
+  },
+  {
+    "id": "C13",
+    "model": "Regex",
+    "reason": "FN",
+    "gold": [
+      29,
+      39,
+      "ИДЕНТИФИКАТОР"
+    ],
+    "predicted": null
+  },
+  {
+    "id": "C14",
+    "model": "Regex",
+    "reason": "FN",
+    "gold": [
+      6,
+      18,
+      "МЕСТО"
+    ],
+    "predicted": null
+  },
+  {
+    "id": "C14",
+    "model": "Regex",
+    "reason": "FN",
+    "gold": [
+      20,
+      39,
+      "ОРГАНИЗАЦИЯ"
+    ],
+    "predicted": null
+  },
+  {
+    "id": "C14",
+    "model": "Regex",
+    "reason": "FN",
+    "gold": [
+      48,
+      70,
+      "ДАТА"
+    ],
+    "predicted": null
+  },
+  {
+    "id": "C16",
+    "model": "Regex",
+    "reason": "FN",
+    "gold": [
+      41,
+      59,
+      "ИМЯ"
+    ],
+    "predicted": null
+  },
+  {
+    "id": "C18",
+    "model": "Regex",
+    "reason": "FN",
+    "gold": [
+      10,
+      20,
+      "ДАТА"
+    ],
+    "predicted": null
+  },
+  {
+    "id": "C18",
+    "model": "Regex",
+    "reason": "FN",
+    "gold": [
+      34,
+      59,
+      "ОРГАНИЗАЦИЯ"
+    ],
+    "predicted": null
+  },
+  {
+    "id": "C19",
+    "model": "Regex",
+    "reason": "FN",
+    "gold": [
+      8,
+      23,
+      "ТЕЛЕФОН"
+    ],
+    "predicted": null
+  },
+  {
+    "id": "C19",
+    "model": "Regex",
+    "reason": "FN",
+    "gold": [
+      32,
+      47,
+      "ИМЯ"
+    ],
+    "predicted": null
+  },
+  {
+    "id": "C20",
+    "model": "Regex",
+    "reason": "FN",
+    "gold": [
+      14,
+      24,
+      "ДАТА"
+    ],
+    "predicted": null
+  },
+  {
+    "id": "C20",
+    "model": "Regex",
+    "reason": "FN",
+    "gold": [
+      36,
+      45,
+      "ВОЗРАСТ"
+    ],
+    "predicted": null
+  },
+  {
+    "id": "C21",
+    "model": "Regex",
+    "reason": "FN",
+    "gold": [
+      12,
+      33,
+      "МЕСТО"
+    ],
+    "predicted": null
+  },
+  {
+    "id": "C21",
+    "model": "Regex",
+    "reason": "FN",
+    "gold": [
+      43,
+      53,
+      "ОРГАНИЗАЦИЯ"
+    ],
+    "predicted": null
+  },
+  {
+    "id": "C22",
+    "model": "Regex",
+    "reason": "FN",
+    "gold": [
+      9,
+      26,
+      "ИМЯ"
+    ],
+    "predicted": null
+  },
+  {
+    "id": "C22",
+    "model": "Regex",
+    "reason": "FN",
+    "gold": [
+      38,
+      49,
+      "ИДЕНТИФИКАТОР"
+    ],
+    "predicted": null
+  },
+  {
+    "id": "C23",
+    "model": "Regex",
+    "reason": "FN",
+    "gold": [
+      30,
+      36,
+      "ИДЕНТИФИКАТОР"
+    ],
+    "predicted": null
+  },
+  {
+    "id": "C23",
+    "model": "Regex",
+    "reason": "FN",
+    "gold": [
+      51,
+      57,
+      "ВОЗРАСТ"
+    ],
+    "predicted": null
+  },
+  {
+    "id": "C24",
+    "model": "Regex",
+    "reason": "FN",
+    "gold": [
+      934,
+      951,
+      "ИМЯ"
+    ],
+    "predicted": null
+  },
+  {
+    "id": "C01",
+    "model": "SciBERT",
+    "reason": "FP",
+    "gold": null,
+    "predicted": [
+      15,
+      22,
+      "ВОЗРАСТ"
+    ]
+  },
+  {
+    "id": "C01",
+    "model": "SciBERT",
+    "reason": "FP",
+    "gold": null,
+    "predicted": [
+      32,
+      40,
+      "ИДЕНТИФИКАТОР"
+    ]
+  },
+  {
+    "id": "C01",
+    "model": "SciBERT",
+    "reason": "FP",
+    "gold": null,
+    "predicted": [
+      41,
+      46,
+      "ВОЗРАСТ"
+    ]
+  },
+  {
+    "id": "C02",
+    "model": "SciBERT",
+    "reason": "FP",
+    "gold": null,
+    "predicted": [
+      16,
+      24,
+      "ИДЕНТИФИКАТОР"
+    ]
+  },
+  {
+    "id": "C02",
+    "model": "SciBERT",
+    "reason": "FP",
+    "gold": null,
+    "predicted": [
+      38,
+      45,
+      "МЕСТО"
+    ]
+  },
+  {
+    "id": "C03",
+    "model": "SciBERT",
+    "reason": "FP",
+    "gold": null,
+    "predicted": [
+      14,
+      29,
+      "ТЕЛЕФОН"
+    ]
+  },
+  {
+    "id": "C04",
+    "model": "SciBERT",
+    "reason": "FP",
+    "gold": null,
+    "predicted": [
+      47,
+      53,
+      "ВОЗРАСТ"
+    ]
+  },
+  {
+    "id": "C05",
+    "model": "SciBERT",
+    "reason": "FP",
+    "gold": null,
+    "predicted": [
+      14,
+      16,
+      "ДАТА"
+    ]
+  },
+  {
+    "id": "C06",
+    "model": "SciBERT",
+    "reason": "FP",
+    "gold": null,
+    "predicted": [
+      44,
+      50,
+      "МЕСТО"
+    ]
+  },
+  {
+    "id": "C07",
+    "model": "SciBERT",
+    "reason": "FP",
+    "gold": null,
+    "predicted": [
+      6,
+      9,
+      "МЕСТО"
+    ]
+  },
+  {
+    "id": "C07",
+    "model": "SciBERT",
+    "reason": "FP",
+    "gold": null,
+    "predicted": [
+      15,
+      27,
+      "МЕСТО"
+    ]
+  },
+  {
+    "id": "C07",
+    "model": "SciBERT",
+    "reason": "FP",
+    "gold": null,
+    "predicted": [
+      39,
+      46,
+      "МЕСТО"
+    ]
+  },
+  {
+    "id": "C08",
+    "model": "SciBERT",
+    "reason": "FP",
+    "gold": null,
+    "predicted": [
+      33,
+      38,
+      "ИМЯ"
+    ]
+  },
+  {
+    "id": "C08",
+    "model": "SciBERT",
+    "reason": "FP",
+    "gold": null,
+    "predicted": [
+      39,
+      45,
+      "МЕСТО"
+    ]
+  },
+  {
+    "id": "C09",
+    "model": "SciBERT",
+    "reason": "FP",
+    "gold": null,
+    "predicted": [
+      9,
+      19,
+      "МЕСТО"
+    ]
+  },
+  {
+    "id": "C09",
+    "model": "SciBERT",
+    "reason": "FP",
+    "gold": null,
+    "predicted": [
+      47,
+      58,
+      "ИМЯ"
+    ]
+  },
+  {
+    "id": "C10",
+    "model": "SciBERT",
+    "reason": "FP",
+    "gold": null,
+    "predicted": [
+      4,
+      12,
+      "ИМЯ"
+    ]
+  },
+  {
+    "id": "C10",
+    "model": "SciBERT",
+    "reason": "FP",
+    "gold": null,
+    "predicted": [
+      14,
+      21,
+      "ИМЯ"
+    ]
+  },
+  {
+    "id": "C10",
+    "model": "SciBERT",
+    "reason": "FP",
+    "gold": null,
+    "predicted": [
+      22,
+      27,
+      "МЕСТО"
+    ]
+  },
+  {
+    "id": "C11",
+    "model": "SciBERT",
+    "reason": "FP",
+    "gold": null,
+    "predicted": [
+      20,
+      31,
+      "МЕСТО"
+    ]
+  },
+  {
+    "id": "C11",
+    "model": "SciBERT",
+    "reason": "FP",
+    "gold": null,
+    "predicted": [
+      39,
+      41,
+      "ИМЯ"
+    ]
+  },
+  {
+    "id": "C11",
+    "model": "SciBERT",
+    "reason": "FP",
+    "gold": null,
+    "predicted": [
+      42,
+      49,
+      "МЕСТО"
+    ]
+  },
+  {
+    "id": "C12",
+    "model": "SciBERT",
+    "reason": "type+boundary",
+    "gold": [
+      54,
+      72,
+      "ВОЗРАСТ"
+    ],
+    "predicted": [
+      69,
+      72,
+      "МЕСТО"
+    ]
+  },
+  {
+    "id": "C13",
+    "model": "SciBERT",
+    "reason": "boundary",
+    "gold": [
+      4,
+      24,
+      "ИМЯ"
+    ],
+    "predicted": [
+      20,
+      24,
+      "ИМЯ"
+    ]
+  },
+  {
+    "id": "C13",
+    "model": "SciBERT",
+    "reason": "FP",
+    "gold": null,
+    "predicted": [
+      19,
+      20,
+      "МЕСТО"
+    ]
+  },
+  {
+    "id": "C14",
+    "model": "SciBERT",
+    "reason": "boundary",
+    "gold": [
+      48,
+      70,
+      "ДАТА"
+    ],
+    "predicted": [
+      61,
+      71,
+      "ДАТА"
+    ]
+  },
+  {
+    "id": "C16",
+    "model": "SciBERT",
+    "reason": "type+boundary",
+    "gold": [
+      41,
+      59,
+      "ИМЯ"
+    ],
+    "predicted": [
+      51,
+      59,
+      "МЕСТО"
+    ]
+  },
+  {
+    "id": "C17",
+    "model": "SciBERT",
+    "reason": "FP",
+    "gold": null,
+    "predicted": [
+      30,
+      45,
+      "ОРГАНИЗАЦИЯ"
+    ]
+  },
+  {
+    "id": "C18",
+    "model": "SciBERT",
+    "reason": "boundary",
+    "gold": [
+      34,
+      59,
+      "ОРГАНИЗАЦИЯ"
+    ],
+    "predicted": [
+      43,
+      59,
+      "ОРГАНИЗАЦИЯ"
+    ]
+  },
+  {
+    "id": "C18",
+    "model": "SciBERT",
+    "reason": "FP",
+    "gold": null,
+    "predicted": [
+      34,
+      42,
+      "ОРГАНИЗАЦИЯ"
+    ]
+  },
+  {
+    "id": "C19",
+    "model": "SciBERT",
+    "reason": "boundary",
+    "gold": [
+      32,
+      47,
+      "ИМЯ"
+    ],
+    "predicted": [
+      32,
+      36,
+      "ИМЯ"
+    ]
+  },
+  {
+    "id": "C19",
+    "model": "SciBERT",
+    "reason": "FP",
+    "gold": null,
+    "predicted": [
+      36,
+      37,
+      "МЕСТО"
+    ]
+  },
+  {
+    "id": "C19",
+    "model": "SciBERT",
+    "reason": "FP",
+    "gold": null,
+    "predicted": [
+      37,
+      41,
+      "ИМЯ"
+    ]
+  },
+  {
+    "id": "C19",
+    "model": "SciBERT",
+    "reason": "FP",
+    "gold": null,
+    "predicted": [
+      43,
+      44,
+      "ИМЯ"
+    ]
+  },
+  {
+    "id": "C19",
+    "model": "SciBERT",
+    "reason": "FP",
+    "gold": null,
+    "predicted": [
+      46,
+      47,
+      "ИМЯ"
+    ]
+  },
+  {
+    "id": "C20",
+    "model": "SciBERT",
+    "reason": "FN",
+    "gold": [
+      36,
+      45,
+      "ВОЗРАСТ"
+    ],
+    "predicted": null
+  },
+  {
+    "id": "C21",
+    "model": "SciBERT",
+    "reason": "boundary",
+    "gold": [
+      12,
+      33,
+      "МЕСТО"
+    ],
+    "predicted": [
+      28,
+      33,
+      "МЕСТО"
+    ]
+  },
+  {
+    "id": "C22",
+    "model": "SciBERT",
+    "reason": "boundary",
+    "gold": [
+      9,
+      26,
+      "ИМЯ"
+    ],
+    "predicted": [
+      12,
+      35,
+      "ИМЯ"
+    ]
+  },
+  {
+    "id": "C22",
+    "model": "SciBERT",
+    "reason": "type+boundary",
+    "gold": [
+      38,
+      49,
+      "ИДЕНТИФИКАТОР"
+    ],
+    "predicted": [
+      44,
+      49,
+      "ТЕЛЕФОН"
+    ]
+  },
+  {
+    "id": "C22",
+    "model": "SciBERT",
+    "reason": "FP",
+    "gold": null,
+    "predicted": [
+      43,
+      44,
+      "ИДЕНТИФИКАТОР"
+    ]
+  },
+  {
+    "id": "C24",
+    "model": "SciBERT",
+    "reason": "FP",
+    "gold": null,
+    "predicted": [
+      70,
+      73,
+      "МЕСТО"
+    ]
+  },
+  {
+    "id": "C24",
+    "model": "SciBERT",
+    "reason": "FP",
+    "gold": null,
+    "predicted": [
+      95,
+      98,
+      "МЕСТО"
+    ]
+  },
+  {
+    "id": "C24",
+    "model": "SciBERT",
+    "reason": "FP",
+    "gold": null,
+    "predicted": [
+      120,
+      123,
+      "МЕСТО"
+    ]
+  },
+  {
+    "id": "C24",
+    "model": "SciBERT",
+    "reason": "FP",
+    "gold": null,
+    "predicted": [
+      145,
+      148,
+      "МЕСТО"
+    ]
+  },
+  {
+    "id": "C24",
+    "model": "SciBERT",
+    "reason": "FP",
+    "gold": null,
+    "predicted": [
+      170,
+      173,
+      "МЕСТО"
+    ]
+  },
+  {
+    "id": "C24",
+    "model": "SciBERT",
+    "reason": "FP",
+    "gold": null,
+    "predicted": [
+      195,
+      198,
+      "МЕСТО"
+    ]
+  },
+  {
+    "id": "C24",
+    "model": "SciBERT",
+    "reason": "FP",
+    "gold": null,
+    "predicted": [
+      220,
+      223,
+      "МЕСТО"
+    ]
+  },
+  {
+    "id": "C24",
+    "model": "SciBERT",
+    "reason": "FP",
+    "gold": null,
+    "predicted": [
+      245,
+      248,
+      "МЕСТО"
+    ]
+  },
+  {
+    "id": "C24",
+    "model": "SciBERT",
+    "reason": "FP",
+    "gold": null,
+    "predicted": [
+      320,
+      323,
+      "МЕСТО"
+    ]
+  },
+  {
+    "id": "C24",
+    "model": "SciBERT",
+    "reason": "FP",
+    "gold": null,
+    "predicted": [
+      345,
+      348,
+      "МЕСТО"
+    ]
+  },
+  {
+    "id": "C24",
+    "model": "SciBERT",
+    "reason": "FP",
+    "gold": null,
+    "predicted": [
+      370,
+      373,
+      "МЕСТО"
+    ]
+  },
+  {
+    "id": "C24",
+    "model": "SciBERT",
+    "reason": "FP",
+    "gold": null,
+    "predicted": [
+      395,
+      398,
+      "МЕСТО"
+    ]
+  },
+  {
+    "id": "C24",
+    "model": "SciBERT",
+    "reason": "FP",
+    "gold": null,
+    "predicted": [
+      420,
+      423,
+      "МЕСТО"
+    ]
+  },
+  {
+    "id": "C24",
+    "model": "SciBERT",
+    "reason": "FP",
+    "gold": null,
+    "predicted": [
+      445,
+      448,
+      "МЕСТО"
+    ]
+  },
+  {
+    "id": "C24",
+    "model": "SciBERT",
+    "reason": "FP",
+    "gold": null,
+    "predicted": [
+      470,
+      473,
+      "МЕСТО"
+    ]
+  },
+  {
+    "id": "C24",
+    "model": "SciBERT",
+    "reason": "FP",
+    "gold": null,
+    "predicted": [
+      495,
+      498,
+      "МЕСТО"
+    ]
+  },
+  {
+    "id": "C24",
+    "model": "SciBERT",
+    "reason": "FP",
+    "gold": null,
+    "predicted": [
+      570,
+      573,
+      "МЕСТО"
+    ]
+  },
+  {
+    "id": "C24",
+    "model": "SciBERT",
+    "reason": "FP",
+    "gold": null,
+    "predicted": [
+      595,
+      598,
+      "МЕСТО"
+    ]
+  },
+  {
+    "id": "C24",
+    "model": "SciBERT",
+    "reason": "FP",
+    "gold": null,
+    "predicted": [
+      620,
+      623,
+      "МЕСТО"
+    ]
+  },
+  {
+    "id": "C24",
+    "model": "SciBERT",
+    "reason": "FP",
+    "gold": null,
+    "predicted": [
+      645,
+      648,
+      "МЕСТО"
+    ]
+  },
+  {
+    "id": "C24",
+    "model": "SciBERT",
+    "reason": "FP",
+    "gold": null,
+    "predicted": [
+      670,
+      673,
+      "МЕСТО"
+    ]
+  },
+  {
+    "id": "C24",
+    "model": "SciBERT",
+    "reason": "FP",
+    "gold": null,
+    "predicted": [
+      695,
+      698,
+      "МЕСТО"
+    ]
+  },
+  {
+    "id": "C24",
+    "model": "SciBERT",
+    "reason": "FP",
+    "gold": null,
+    "predicted": [
+      720,
+      723,
+      "МЕСТО"
+    ]
+  },
+  {
+    "id": "C24",
+    "model": "SciBERT",
+    "reason": "FP",
+    "gold": null,
+    "predicted": [
+      745,
+      748,
+      "МЕСТО"
+    ]
+  },
+  {
+    "id": "C24",
+    "model": "SciBERT",
+    "reason": "FP",
+    "gold": null,
+    "predicted": [
+      795,
+      798,
+      "МЕСТО"
+    ]
+  },
+  {
+    "id": "C24",
+    "model": "SciBERT",
+    "reason": "FP",
+    "gold": null,
+    "predicted": [
+      820,
+      823,
+      "МЕСТО"
+    ]
+  },
+  {
+    "id": "C24",
+    "model": "SciBERT",
+    "reason": "FP",
+    "gold": null,
+    "predicted": [
+      845,
+      848,
+      "МЕСТО"
+    ]
+  },
+  {
+    "id": "C24",
+    "model": "SciBERT",
+    "reason": "FP",
+    "gold": null,
+    "predicted": [
+      870,
+      873,
+      "МЕСТО"
+    ]
+  },
+  {
+    "id": "C24",
+    "model": "SciBERT",
+    "reason": "FP",
+    "gold": null,
+    "predicted": [
+      895,
+      898,
+      "МЕСТО"
+    ]
+  },
+  {
+    "id": "C25",
+    "model": "SciBERT",
+    "reason": "FP",
+    "gold": null,
+    "predicted": [
+      227,
+      230,
+      "ИМЯ"
+    ]
+  },
+  {
+    "id": "C25",
+    "model": "SciBERT",
+    "reason": "FP",
+    "gold": null,
+    "predicted": [
+      447,
+      450,
+      "ИМЯ"
+    ]
+  },
+  {
+    "id": "C01",
+    "model": "RuBERT",
+    "reason": "FP",
+    "gold": null,
+    "predicted": [
+      15,
+      17,
+      "ВОЗРАСТ"
+    ]
+  },
+  {
+    "id": "C01",
+    "model": "RuBERT",
+    "reason": "FP",
+    "gold": null,
+    "predicted": [
+      32,
+      40,
+      "ИДЕНТИФИКАТОР"
+    ]
+  },
+  {
+    "id": "C01",
+    "model": "RuBERT",
+    "reason": "FP",
+    "gold": null,
+    "predicted": [
+      41,
+      46,
+      "ВОЗРАСТ"
+    ]
+  },
+  {
+    "id": "C02",
+    "model": "RuBERT",
+    "reason": "FP",
+    "gold": null,
+    "predicted": [
+      16,
+      24,
+      "ИДЕНТИФИКАТОР"
+    ]
+  },
+  {
+    "id": "C03",
+    "model": "RuBERT",
+    "reason": "FP",
+    "gold": null,
+    "predicted": [
+      14,
+      29,
+      "ТЕЛЕФОН"
+    ]
+  },
+  {
+    "id": "C04",
+    "model": "RuBERT",
+    "reason": "FP",
+    "gold": null,
+    "predicted": [
+      47,
+      53,
+      "ВОЗРАСТ"
+    ]
+  },
+  {
+    "id": "C05",
+    "model": "RuBERT",
+    "reason": "FP",
+    "gold": null,
+    "predicted": [
+      14,
+      16,
+      "ДАТА"
+    ]
+  },
+  {
+    "id": "C05",
+    "model": "RuBERT",
+    "reason": "FP",
+    "gold": null,
+    "predicted": [
+      20,
+      22,
+      "ДАТА"
+    ]
+  },
+  {
+    "id": "C05",
+    "model": "RuBERT",
+    "reason": "FP",
+    "gold": null,
+    "predicted": [
+      39,
+      41,
+      "ДАТА"
+    ]
+  },
+  {
+    "id": "C05",
+    "model": "RuBERT",
+    "reason": "FP",
+    "gold": null,
+    "predicted": [
+      48,
+      51,
+      "ТЕЛЕФОН"
+    ]
+  },
+  {
+    "id": "C08",
+    "model": "RuBERT",
+    "reason": "FP",
+    "gold": null,
+    "predicted": [
+      51,
+      54,
+      "ОРГАНИЗАЦИЯ"
+    ]
+  },
+  {
+    "id": "C12",
+    "model": "RuBERT",
+    "reason": "boundary",
+    "gold": [
+      54,
+      72,
+      "ВОЗРАСТ"
+    ],
+    "predicted": [
+      64,
+      72,
+      "ВОЗРАСТ"
+    ]
+  },
+  {
+    "id": "C14",
+    "model": "RuBERT",
+    "reason": "type+boundary",
+    "gold": [
+      6,
+      18,
+      "МЕСТО"
+    ],
+    "predicted": [
+      13,
+      18,
+      "ОРГАНИЗАЦИЯ"
+    ]
+  },
+  {
+    "id": "C15",
+    "model": "RuBERT",
+    "reason": "boundary",
+    "gold": [
+      6,
+      21,
+      "ПОЧТА"
+    ],
+    "predicted": [
+      8,
+      21,
+      "ПОЧТА"
+    ]
+  },
+  {
+    "id": "C15",
+    "model": "RuBERT",
+    "reason": "boundary",
+    "gold": [
+      33,
+      56,
+      "ПОЧТА"
+    ],
+    "predicted": [
+      43,
+      56,
+      "ПОЧТА"
+    ]
+  },
+  {
+    "id": "C15",
+    "model": "RuBERT",
+    "reason": "FP",
+    "gold": null,
+    "predicted": [
+      7,
+      8,
+      "ТЕЛЕФОН"
+    ]
+  },
+  {
+    "id": "C17",
+    "model": "RuBERT",
+    "reason": "FP",
+    "gold": null,
+    "predicted": [
+      30,
+      45,
+      "ОРГАНИЗАЦИЯ"
+    ]
+  },
+  {
+    "id": "C18",
+    "model": "RuBERT",
+    "reason": "boundary",
+    "gold": [
+      34,
+      59,
+      "ОРГАНИЗАЦИЯ"
+    ],
+    "predicted": [
+      43,
+      59,
+      "ОРГАНИЗАЦИЯ"
+    ]
+  },
+  {
+    "id": "C18",
+    "model": "RuBERT",
+    "reason": "FP",
+    "gold": null,
+    "predicted": [
+      34,
+      42,
+      "ИМЯ"
+    ]
+  },
+  {
+    "id": "C20",
+    "model": "RuBERT",
+    "reason": "boundary",
+    "gold": [
+      36,
+      45,
+      "ВОЗРАСТ"
+    ],
+    "predicted": [
+      39,
+      45,
+      "ВОЗРАСТ"
+    ]
+  },
+  {
+    "id": "C20",
+    "model": "RuBERT",
+    "reason": "FP",
+    "gold": null,
+    "predicted": [
+      36,
+      38,
+      "ВОЗРАСТ"
+    ]
+  },
+  {
+    "id": "C20",
+    "model": "RuBERT",
+    "reason": "FP",
+    "gold": null,
+    "predicted": [
+      38,
+      39,
+      "ТЕЛЕФОН"
+    ]
+  },
+  {
+    "id": "C21",
+    "model": "RuBERT",
+    "reason": "type+boundary",
+    "gold": [
+      12,
+      33,
+      "МЕСТО"
+    ],
+    "predicted": [
+      20,
+      27,
+      "ОРГАНИЗАЦИЯ"
+    ]
+  },
+  {
+    "id": "C21",
+    "model": "RuBERT",
+    "reason": "FP",
+    "gold": null,
+    "predicted": [
+      28,
+      33,
+      "ИМЯ"
+    ]
+  },
+  {
+    "id": "C22",
+    "model": "RuBERT",
+    "reason": "boundary",
+    "gold": [
+      38,
+      49,
+      "ИДЕНТИФИКАТОР"
+    ],
+    "predicted": [
+      38,
+      46,
+      "ИДЕНТИФИКАТОР"
+    ]
+  },
+  {
+    "id": "C22",
+    "model": "RuBERT",
+    "reason": "FP",
+    "gold": null,
+    "predicted": [
+      46,
+      49,
+      "ТЕЛЕФОН"
+    ]
+  },
+  {
+    "id": "C23",
+    "model": "RuBERT",
+    "reason": "type",
+    "gold": [
+      30,
+      36,
+      "ИДЕНТИФИКАТОР"
+    ],
+    "predicted": [
+      30,
+      36,
+      "ДАТА"
+    ]
+  },
+  {
+    "id": "C24",
+    "model": "RuBERT",
+    "reason": "boundary",
+    "gold": [
+      934,
+      951,
+      "ИМЯ"
+    ],
+    "predicted": [
+      946,
+      951,
+      "ИМЯ"
+    ]
+  },
+  {
+    "id": "C01",
+    "model": "Hybrid",
+    "reason": "FP",
+    "gold": null,
+    "predicted": [
+      15,
+      17,
+      "ВОЗРАСТ"
+    ]
+  },
+  {
+    "id": "C01",
+    "model": "Hybrid",
+    "reason": "FP",
+    "gold": null,
+    "predicted": [
+      32,
+      40,
+      "ИДЕНТИФИКАТОР"
+    ]
+  },
+  {
+    "id": "C01",
+    "model": "Hybrid",
+    "reason": "FP",
+    "gold": null,
+    "predicted": [
+      41,
+      46,
+      "ВОЗРАСТ"
+    ]
+  },
+  {
+    "id": "C02",
+    "model": "Hybrid",
+    "reason": "FP",
+    "gold": null,
+    "predicted": [
+      16,
+      24,
+      "ИДЕНТИФИКАТОР"
+    ]
+  },
+  {
+    "id": "C03",
+    "model": "Hybrid",
+    "reason": "FP",
+    "gold": null,
+    "predicted": [
+      14,
+      29,
+      "ТЕЛЕФОН"
+    ]
+  },
+  {
+    "id": "C04",
+    "model": "Hybrid",
+    "reason": "FP",
+    "gold": null,
+    "predicted": [
+      47,
+      53,
+      "ВОЗРАСТ"
+    ]
+  },
+  {
+    "id": "C05",
+    "model": "Hybrid",
+    "reason": "FP",
+    "gold": null,
+    "predicted": [
+      14,
+      16,
+      "ДАТА"
+    ]
+  },
+  {
+    "id": "C05",
+    "model": "Hybrid",
+    "reason": "FP",
+    "gold": null,
+    "predicted": [
+      20,
+      22,
+      "ДАТА"
+    ]
+  },
+  {
+    "id": "C05",
+    "model": "Hybrid",
+    "reason": "FP",
+    "gold": null,
+    "predicted": [
+      39,
+      41,
+      "ДАТА"
+    ]
+  },
+  {
+    "id": "C05",
+    "model": "Hybrid",
+    "reason": "FP",
+    "gold": null,
+    "predicted": [
+      48,
+      51,
+      "ТЕЛЕФОН"
+    ]
+  },
+  {
+    "id": "C08",
+    "model": "Hybrid",
+    "reason": "FP",
+    "gold": null,
+    "predicted": [
+      51,
+      54,
+      "ОРГАНИЗАЦИЯ"
+    ]
+  },
+  {
+    "id": "C12",
+    "model": "Hybrid",
+    "reason": "boundary",
+    "gold": [
+      54,
+      72,
+      "ВОЗРАСТ"
+    ],
+    "predicted": [
+      64,
+      72,
+      "ВОЗРАСТ"
+    ]
+  },
+  {
+    "id": "C14",
+    "model": "Hybrid",
+    "reason": "type+boundary",
+    "gold": [
+      6,
+      18,
+      "МЕСТО"
+    ],
+    "predicted": [
+      13,
+      18,
+      "ОРГАНИЗАЦИЯ"
+    ]
+  },
+  {
+    "id": "C17",
+    "model": "Hybrid",
+    "reason": "FP",
+    "gold": null,
+    "predicted": [
+      30,
+      45,
+      "ОРГАНИЗАЦИЯ"
+    ]
+  },
+  {
+    "id": "C18",
+    "model": "Hybrid",
+    "reason": "boundary",
+    "gold": [
+      34,
+      59,
+      "ОРГАНИЗАЦИЯ"
+    ],
+    "predicted": [
+      43,
+      59,
+      "ОРГАНИЗАЦИЯ"
+    ]
+  },
+  {
+    "id": "C18",
+    "model": "Hybrid",
+    "reason": "FP",
+    "gold": null,
+    "predicted": [
+      34,
+      42,
+      "ИМЯ"
+    ]
+  },
+  {
+    "id": "C20",
+    "model": "Hybrid",
+    "reason": "boundary",
+    "gold": [
+      36,
+      45,
+      "ВОЗРАСТ"
+    ],
+    "predicted": [
+      39,
+      45,
+      "ВОЗРАСТ"
+    ]
+  },
+  {
+    "id": "C20",
+    "model": "Hybrid",
+    "reason": "FP",
+    "gold": null,
+    "predicted": [
+      36,
+      38,
+      "ВОЗРАСТ"
+    ]
+  },
+  {
+    "id": "C20",
+    "model": "Hybrid",
+    "reason": "FP",
+    "gold": null,
+    "predicted": [
+      38,
+      39,
+      "ТЕЛЕФОН"
+    ]
+  },
+  {
+    "id": "C21",
+    "model": "Hybrid",
+    "reason": "type+boundary",
+    "gold": [
+      12,
+      33,
+      "МЕСТО"
+    ],
+    "predicted": [
+      20,
+      27,
+      "ОРГАНИЗАЦИЯ"
+    ]
+  },
+  {
+    "id": "C21",
+    "model": "Hybrid",
+    "reason": "FP",
+    "gold": null,
+    "predicted": [
+      28,
+      33,
+      "ИМЯ"
+    ]
+  },
+  {
+    "id": "C22",
+    "model": "Hybrid",
+    "reason": "boundary",
+    "gold": [
+      38,
+      49,
+      "ИДЕНТИФИКАТОР"
+    ],
+    "predicted": [
+      38,
+      46,
+      "ИДЕНТИФИКАТОР"
+    ]
+  },
+  {
+    "id": "C22",
+    "model": "Hybrid",
+    "reason": "FP",
+    "gold": null,
+    "predicted": [
+      46,
+      49,
+      "ТЕЛЕФОН"
+    ]
+  },
+  {
+    "id": "C23",
+    "model": "Hybrid",
+    "reason": "type",
+    "gold": [
+      30,
+      36,
+      "ИДЕНТИФИКАТОР"
+    ],
+    "predicted": [
+      30,
+      36,
+      "ДАТА"
+    ]
+  },
+  {
+    "id": "C24",
+    "model": "Hybrid",
+    "reason": "boundary",
+    "gold": [
+      934,
+      951,
+      "ИМЯ"
+    ],
+    "predicted": [
+      946,
+      951,
+      "ИМЯ"
+    ]
+  }
+]
