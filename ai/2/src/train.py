@@ -9,6 +9,7 @@ import mlflow
 import sklearn
 import matplotlib.pyplot as plt
 import joblib
+import json
 
 from sklearn.model_selection import cross_val_predict
 from sklearn.compose import ColumnTransformer, TransformedTargetRegressor
@@ -27,8 +28,13 @@ from uuid import uuid4
 
 ROOT = Path(__file__).resolve().parents[1]
 
+CONFIG_PATH = ROOT / "configs" / "config.json"
+
+with CONFIG_PATH.open(encoding="utf-8") as file:
+    config = json.load(file)
+
 mlflow.set_tracking_uri("sqlite:///" + (ROOT / "mlflow.db").as_posix())
-mlflow.set_experiment("FishGrow")
+mlflow.set_experiment(config["experiment_name"])
 fish = pd.read_csv(ROOT / "data/fish_participant.csv")
 split = pd.read_csv(ROOT / "data/split.csv", index_col="index")
 
@@ -98,15 +104,13 @@ elif experiment == "E2":
     ])
 
     param_grid = {
-        "target__regressor__alpha": [
-            0.001, 0.01, 0.1, 1, 10, 100
-        ]
+        "target__regressor__alpha": config["ridge"]["alpha_grid"]
     }
 
     search = GridSearchCV(
         model,
         param_grid,
-        cv=GroupKFold(n_splits=5),
+        cv=GroupKFold(n_splits=config["cv_folds"]),
         scoring="neg_mean_absolute_error"
     )
 
@@ -138,8 +142,8 @@ elif experiment == "E3":
         ("prep", preprocess),
         ("target", TransformedTargetRegressor(
             regressor=RandomForestRegressor(
-                n_estimators=100,
-                random_state=42
+                n_estimators=config["random_forest"]["n_estimators"],
+                random_state=config["random_state"]
             ),
             func=np.log,
             inverse_func=np.exp
@@ -147,14 +151,14 @@ elif experiment == "E3":
     ])
 
     param_grid = {
-        "target__regressor__max_depth": [4, 8, None],
-        "target__regressor__min_samples_leaf": [1, 2]
+        "target__regressor__max_depth":config["random_forest"]["max_depth"],
+        "target__regressor__min_samples_leaf":config["random_forest"]["min_samples_leaf"]
     }
 
     search = GridSearchCV(
         model,
         param_grid,
-        cv=GroupKFold(n_splits=5),
+        cv=GroupKFold(n_splits=config["cv_folds"]),
         scoring="neg_mean_absolute_error"
     )
 
@@ -185,7 +189,7 @@ elif experiment == "E4":
         ("volume", FunctionTransformer(add_volume)),
         ("prep", preprocess),
         ("target", TransformedTargetRegressor(
-            regressor=Ridge(alpha=0.1),
+            regressor=Ridge(alpha=config["ridge"]["volume_alpha"]),
             func=np.log,
             inverse_func=np.exp
         ))
@@ -198,7 +202,7 @@ elif experiment == "E4":
 else:
     raise ValueError("Неизвестный эксперимент")
 
-cv = GroupKFold(n_splits=5)
+cv = GroupKFold(n_splits=config["cv_folds"])
 
 scores = cross_validate(
     model,
@@ -245,8 +249,8 @@ with mlflow.start_run(run_name=f"{experiment}-{strategy}-{uuid4().hex[:8]}") as 
         "strategy": strategy,
         "cv": "GroupKFold",
         "folds": cv.n_splits,
-        "split_seed": 42,
-        "test_group_fraction": 0.2,
+        "split_seed": config["split"]["seed"],
+        "test_group_fraction": config["split"]["test_group_fraction"],
         "features": features,
         "data_sha256": hashlib.sha256(
             (ROOT / "data/fish_participant.csv").read_bytes()
@@ -288,13 +292,13 @@ with mlflow.start_run(run_name=f"{experiment}-{strategy}-{uuid4().hex[:8]}") as 
     
     if experiment == "E3":
         mlflow.log_params(search.best_params_)
-        mlflow.log_param("n_estimators", 100)
-        mlflow.log_param("random_state", 42)
+        mlflow.log_param("n_estimators", config["random_forest"]["n_estimators"])
+        mlflow.log_param("random_state", config["random_state"])
         mlflow.log_param("selection_metric", "MAE")
         mlflow.log_param("scaler", "StandardScaler")
         mlflow.log_param("target_transform", "log")
         mlflow.log_param("param_grid", str(param_grid))
-        mlflow.log_param("search_budget", 30)
+        mlflow.log_param("search_budget",len(search.cv_results_["params"]) * search.n_splits_)
         grid_results = pd.DataFrame({
             "max_depth": [
                 p["target__regressor__max_depth"]
@@ -322,7 +326,7 @@ with mlflow.start_run(run_name=f"{experiment}-{strategy}-{uuid4().hex[:8]}") as 
         mlflow.log_artifact(str(grid_path))
 
     if experiment == "E4":
-        mlflow.log_param("alpha", 0.1)
+        mlflow.log_param("alpha", config["ridge"]["volume_alpha"])
         mlflow.log_param("scaler", "StandardScaler")
         mlflow.log_param("target_transform", "log")
         mlflow.log_param("volume_feature", True)
@@ -343,7 +347,8 @@ with mlflow.start_run(run_name=f"{experiment}-{strategy}-{uuid4().hex[:8]}") as 
             "coefficients.csv"
         )
     mlflow.log_artifact(str(ROOT / "data/split.csv"))
-
+    mlflow.log_artifact(str(CONFIG_PATH))
+    
     for name, values in metrics.items():
         mlflow.log_metric(f"cv_{name}_mean", values.mean())
         mlflow.log_metric(f"cv_{name}_std", values.std())
@@ -399,7 +404,6 @@ with mlflow.start_run(run_name=f"{experiment}-{strategy}-{uuid4().hex[:8]}") as 
 
     mlflow.log_artifact(str(path))
 
-    plt.show()
     plt.close(fig)
 
     model.fit(X_train, y_train)
