@@ -1,0 +1,16 @@
+model: E1
+imgsz: 640
+beta: 0.75
+nms_iou: 0.7
+matching_iou: 0.5
+thresholds:
+  Hardhat: 0.34
+  Mask: 0.02
+  NO-Hardhat: 0.11
+  NO-Mask: 0.19
+  NO-Safety Vest: 0.7
+  Person: 0.59
+  Safety Cone: 0.25
+  Safety Vest: 0.38
+  machinery: 0.27
+  vehicle: 0.13

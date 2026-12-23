@@ -1,88 +1,51 @@
-# PPE Detection for Construction Site Safety using YoloV8
-![Alt text](assets/videoconstruc2.gif)
-> 4,764 workers died on the job in 2020 (3.4 per 100,000 full-time equivalent workers). Workers in transportation and material moving occupations and construction and extraction occupations accounted for nearly half of all fatal occupational injuries (47.4 percent), representing 1,282 and 976 workplace deaths, respectively. 
->
-> *Occupational Safety and Health Administration (US Department of Labour)*
+# Лабораторная №3 · Обнаружение СИЗ
 
+[Отчёт](reports/lab03-report.md) · [Блокнот](notebooks/03-ppe.ipynb) · [Паспорт данных](data/README.md) · [Методичка](docs/lab03-assignment.pdf) · [Исходный README](README.upstream.md) · [Черновик запроса на слияние](reports/merge-request.md)
 
-## Introduction
+Выбранная E1 показывает mAP50 0,2575 на Test. При индивидуальных порогах найдено 27 из 146 нарушений. Проверять решения должен человек.
 
-There have been various accidents in construction sites, due to the lack of safety equipments for workers. The aim of this project was to detect PPE on a worker, which can be further used for tracking and triggerring alarm (safety monitoring) in future. We use the dataset provided by Roboflow on [**Construction Site Safety Image Dataset**](https://universe.roboflow.com/roboflow-universe-projects/construction-site-safety). 
+[Подготовка к защите](reports/defense.md) · [Измерения ONNX](reports/onnx/comparison.csv)
 
-For easier use the dataset is already uploaded here: [**Kaggle Dataset**](https://www.kaggle.com/datasets/snehilsanyal/construction-site-safety-image-dataset-roboflow).
+## Запуск
 
-The dataset consists of 2801 image samples with labels in YoloV8 format. These images are split into `train: 2605`, `valid: 114` and `test: 82` sets. Each folder consists of `images` and `labels` folders.
+Команды PowerShell из каталога `ai/3`. Проверено на Windows, Python 3.11.18, Intel Core i5-12500H, RTX 4060 Laptop 8 ГиБ и PyTorch CUDA 12.8. Для готового окружения достаточно активировать `ppe-yolo`. При создании нового окружения выполнить следующие команды.
 
-There are 10 classes to detect from the dataset: 
-
-**'Hardhat', 'Mask', 'NO-Hardhat', 'NO-Mask', 'NO-Safety Vest', 'Person', 'Safety Cone', 'Safety Vest', 'machinery', 'vehicle'**
-
-
-![](assets/ppe.webp)
-
-
-## Setup
-
-The code was run on Kaggle, with a P100 GPU. We installed the `ultralytics` library by [**Ultralytics**](https://docs.ultralytics.com) to run YoloV8 custom object detection on the dataset.
-
-For more information check out this notebook: [**Check yo'self before you wreck yo'self - CSS EDA**](https://www.kaggle.com/code/snehilsanyal/check-yo-self-before-you-wreck-yo-self-css-eda). 
-
-**Note:** This repository contains all the results, visualizations and best model after custom training on the dataset.
-
-## File Hierarchy
-
-1. `data` folder consists of the yaml file required for training. It also contains 3 folders `train`, `valid` and `test`. Each of these folders have 2 subfolders `images` (with .jpg files) and `labels` (with .txt annotations).
-2. `results` folder consists of the prediction results of the model, confusion matrix plot, visualizations of the train and valid batches and PR curves.
-3. `models` folder consists of 2 models, `yolov8n.pt` which is the pre-trained model on COCO128.yaml and `best.pt` which is the custom trained yolov8n model on our dataset.
-4. `source_files` folder consists of videos and images for evaluation of our custom trained model.
-5. `output` folder consists of output produced by our custom object detection model after 100 epochs of training.
-
-
-
-## Code
-
-```
-├───.ipynb_checkpoints
-├───assets
-├───data
-├───├──data.yaml
-├───├──ppe_data.yaml
-│   ├───test
-│   │   ├───images
-│   │   └───labels
-│   ├───train
-│   │   ├───images
-│   │   └───labels
-│   └───valid
-│       ├───images
-│       └───labels
-├───models
-├───output
-│   └───output_yolov8n_100e
-├───results
-└───source_files
+```powershell
+conda create -n ppe-yolo python=3.11 -y
+conda activate ppe-yolo
+python -m pip install -r requirements.txt
+python -m ipykernel install --user --name ppe-yolo
 ```
 
-## Results
+Готовые кадры лежат в `data/prepared`, веса в `runs/ppe/E1/weights/best.pt` и аналогичном каталоге E2. Для просмотра результатов обучение не требуется. Для демонстрации на CPU и проверки из сохранённых данных:
 
-The training of YoloV8n model was done for 100 epochs and was completed in 2.719 hours. After training, we get the following results:
+```powershell
+python src/inspect_ppe.py
+python -m unittest discover -s tests -v
+```
 
-![Alt text](results/confusion_matrix.png)
+Первая команда выводит JSON контрольного кадра и рисует FP красным, FN оранжевым в `reports/errors` по сохранённой оценке. Для другого файла используйте `--image=имя.jpg`. Шесть галерей формируются разделом 12 блокнота. Тест ONNX требует файла модели и CSV. Если они отсутствуют, сначала выполните экспорт.
 
-![Alt text](results/train_batch14672.jpg)
+```powershell
+$env:YOLO_CONFIG_DIR = "$PWD/output/yolo"
+python src/export_onnx.py
+```
 
-![Alt text](results/val_batch2_pred.jpg)
+Для повторения обучения и оценки используйте отдельную копию проекта с GPU. При наличии каталогов старых запусков Ultralytics может добавить суффикс, а скрипт оценки читает строго E1 и E2. Сохраните исходные результаты отдельно. Команды оценки обновляют отчётные CSV.
 
-![Alt text](results/results.png)
+```powershell
+python src/predict.py
+python src/train.py E1
+python src/train.py E2
+python src/evaluate.py val
+```
 
-## Outputs
+Первая команда выполняет E0. Параметры обучения заданы в `configs/e1.yaml` и `configs/e2.yaml`. В блокноте выберите ядро ppe-yolo. Для пересборки с нуля нужны оригинальные train, valid и test из [v28](data/README.md) в `data/raw/css-data`. Разделы подготовки могут перезаписать разбиение. В разделе 9 пороги формируются по Validation. После фиксации модели и порогов запускается итоговая оценка.
 
-![Alt text](output/output_yolov8n_100e/construction-safety.jpg)
-![Alt text](output/output_yolov8n_100e/portrait-of-woman-with-mask-and-man-with-safety-glasses-on-a-construction-HX01FH.jpg)
-![Alt text](output/output_yolov8n_100e/two-young-construction-workers-wearing-555864.jpg)
-## Future Work
+```powershell
+python src/evaluate.py test
+```
 
-1. Train the model for more epochs.
-2. Compare with 4 other models by YoloV8.
-3. Create ID tracking of workers and save bounding boxes of workers not wearing proper PPE.
-4. ML App deployment with alarm trigerring.
+Разделы 11–14 используют полученные артефакты. Системный замер в разделе 13 выполняется на GPU при batch 1. Сравнение ONNX в разделе 14 выполняется на CPU до NMS. Числа в отчёте относятся к сохранённому запуску.
+
+Основа проекта — [Construction Site Safety PPE Detection](https://github.com/snehilsanyal/Construction-Site-Safety-PPE-Detection). Условия использования данных приведены в паспорте.
