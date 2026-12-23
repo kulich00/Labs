@@ -8,6 +8,7 @@ import subprocess
 import mlflow
 import sklearn
 import matplotlib.pyplot as plt
+import joblib
 
 from sklearn.model_selection import cross_val_predict
 from sklearn.compose import ColumnTransformer, TransformedTargetRegressor
@@ -21,7 +22,7 @@ from sklearn.model_selection import GridSearchCV
 from sklearn.preprocessing import StandardScaler
 from sklearn.pipeline import Pipeline
 from sklearn.ensemble import RandomForestRegressor
- 
+from features import add_volume 
 from uuid import uuid4
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -167,6 +168,33 @@ elif experiment == "E3":
     features = "Species, Length3, Height, Width"
     strategy = "random-forest"
 
+elif experiment == "E4":
+    numeric = ["Length3", "Height", "Width", "Volume"]
+
+    sizes = make_pipeline(
+        FunctionTransformer(np.log),
+        StandardScaler()
+    )
+
+    preprocess = ColumnTransformer([
+        ("species", OneHotEncoder(handle_unknown="ignore"), ["Species"]),
+        ("sizes", sizes, numeric)
+    ])
+
+    model = Pipeline([
+        ("volume", FunctionTransformer(add_volume)),
+        ("prep", preprocess),
+        ("target", TransformedTargetRegressor(
+            regressor=Ridge(alpha=0.1),
+            func=np.log,
+            inverse_func=np.exp
+        ))
+    ])
+
+    model_name = "Ridge"
+    features = "Species, Length3, Height, Width, Volume"
+    strategy = "ridge-volume"
+
 else:
     raise ValueError("Неизвестный эксперимент")
 
@@ -178,8 +206,32 @@ scores = cross_validate(
     y_train,
     groups=groups,
     cv=cv,
-    scoring=["neg_mean_squared_error", "neg_mean_absolute_error", "r2"]
+    scoring=["neg_mean_squared_error", "neg_mean_absolute_error", "r2"],
+    return_estimator=True
 )
+if experiment in ["E2", "E4"]:
+    coefficients = []
+
+    for fitted in scores["estimator"]:
+        regressor = fitted["target"].regressor_
+
+        scaler = fitted["prep"].named_transformers_["sizes"][-1]
+
+        coef = regressor.coef_[-len(numeric):]
+
+        beta = pd.Series(
+            coef / scaler.scale_,
+            index=numeric
+        )
+
+        effective = beta.iloc[:3] + beta.get("Volume", 0)
+
+        coefficients.append(effective)
+
+    coef_table = pd.DataFrame(coefficients)
+
+    print("\nУстойчивость коэффициентов:")
+    print(coef_table.agg(["mean", "std"]).round(4))
 
 metrics = {
     "mse": -scores["test_neg_mean_squared_error"],
@@ -206,7 +258,23 @@ with mlflow.start_run(run_name=f"{experiment}-{strategy}-{uuid4().hex[:8]}") as 
         mlflow.log_param("alpha_grid", param_grid["target__regressor__alpha"])
         mlflow.log_param("scaler", "StandardScaler")
         mlflow.log_param("selection_metric", "MAE")
+        grid_results = pd.DataFrame({
+            "alpha": search.cv_results_["param_target__regressor__alpha"],
+            "MAE_mean": -search.cv_results_["mean_test_score"],
+            "MAE_std": search.cv_results_["std_test_score"]
+        })
 
+        print("\nРезультаты подбора alpha:")
+        print(grid_results.to_string(index=False))
+
+        grid_dir = ROOT / "reports" / "grid_search"
+        grid_dir.mkdir(parents=True, exist_ok=True)
+
+        grid_path = grid_dir / "E2_alpha.csv"
+
+        grid_results.to_csv(grid_path, index=False)
+
+        mlflow.log_artifact(str(grid_path))
     mlflow.set_tags({
         "git_commit": subprocess.check_output(
             ["git", "rev-parse", "HEAD"],
@@ -217,7 +285,63 @@ with mlflow.start_run(run_name=f"{experiment}-{strategy}-{uuid4().hex[:8]}") as 
         "sklearn": sklearn.__version__,
         "mlflow": mlflow.__version__
     })
+    
+    if experiment == "E3":
+        mlflow.log_params(search.best_params_)
+        mlflow.log_param("n_estimators", 100)
+        mlflow.log_param("random_state", 42)
+        mlflow.log_param("selection_metric", "MAE")
+        mlflow.log_param("scaler", "StandardScaler")
+        mlflow.log_param("target_transform", "log")
+        mlflow.log_param("param_grid", str(param_grid))
+        mlflow.log_param("search_budget", 30)
+        grid_results = pd.DataFrame({
+            "max_depth": [
+                p["target__regressor__max_depth"]
+                if p["target__regressor__max_depth"] is not None
+                else "Без ограничения"
+                for p in search.cv_results_["params"]
+            ],
+            "min_samples_leaf": search.cv_results_[
+                "param_target__regressor__min_samples_leaf"
+            ],
+            "MAE_mean": -search.cv_results_["mean_test_score"],
+            "MAE_std": search.cv_results_["std_test_score"]
+        })
 
+        print("\nРезультаты подбора гиперпараметров E3:")
+        print(grid_results.to_string(index=False))
+
+        grid_dir = ROOT / "reports" / "grid_search"
+        grid_dir.mkdir(parents=True, exist_ok=True)
+
+        grid_path = grid_dir / "E3_grid.csv"
+
+        grid_results.to_csv(grid_path, index=False)
+
+        mlflow.log_artifact(str(grid_path))
+
+    if experiment == "E4":
+        mlflow.log_param("alpha", 0.1)
+        mlflow.log_param("scaler", "StandardScaler")
+        mlflow.log_param("target_transform", "log")
+        mlflow.log_param("volume_feature", True)
+        mlflow.log_param(
+            "volume_formula",
+            "Length3 * Height * Width"
+        )
+
+    if experiment in ["E2", "E4"]:
+        for column in coef_table.columns:
+            mlflow.log_metric(
+                f"coef_{column}_std",
+                coef_table[column].std()
+            )
+
+        mlflow.log_text(
+            coef_table.to_csv(index=False),
+            "coefficients.csv"
+        )
     mlflow.log_artifact(str(ROOT / "data/split.csv"))
 
     for name, values in metrics.items():
@@ -239,6 +363,14 @@ with mlflow.start_run(run_name=f"{experiment}-{strategy}-{uuid4().hex[:8]}") as 
     results["Prediction"] = predictions
     results["Residual"] = residuals
     results["AbsoluteError"] = residuals.abs()
+    predictions_dir = ROOT / "reports" / "predictions"
+    predictions_dir.mkdir(parents=True, exist_ok=True)
+
+    predictions_path = predictions_dir / f"{experiment}_cv.csv"
+
+    results.to_csv(predictions_path, index_label="index")
+
+    mlflow.log_artifact(str(predictions_path))
 
     print("\nСтатистика остатков:")
     print(residuals.describe())
@@ -270,4 +402,33 @@ with mlflow.start_run(run_name=f"{experiment}-{strategy}-{uuid4().hex[:8]}") as 
     plt.show()
     plt.close(fig)
 
+    model.fit(X_train, y_train)
+
+    models_dir = ROOT / "models"
+    models_dir.mkdir(parents=True, exist_ok=True)
+
+    filename = "best_model" if experiment == "E2" else experiment
+
+    model_path = models_dir / f"{filename}.joblib"
+
+    joblib.dump(model, model_path)
+
+    mlflow.log_artifact(str(model_path), artifact_path="model")
+
+    loaded_model = joblib.load(model_path)
+
+    np.testing.assert_allclose(
+        model.predict(X_train),
+        loaded_model.predict(X_train),
+        rtol=1e-10,
+        atol=1e-10
+    )
+
+    model_path.with_suffix(".run_id").write_text(
+        run.info.run_id,
+        encoding="utf-8"
+    )
+
+    print("Модель сохранена:", model_path)
+    print("Проверка загрузки модели успешно пройдена")
     print("Run ID:", run.info.run_id)
