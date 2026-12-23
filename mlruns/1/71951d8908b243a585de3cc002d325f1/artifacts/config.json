@@ -1,0 +1,21 @@
+{
+    "experiment_name": "FishGrow",
+    "random_state": 42,
+    "cv_folds": 5,
+
+    "split": {
+        "seed": 42,
+        "test_group_fraction": 0.2
+    },
+
+    "ridge": {
+        "alpha_grid": [0.001, 0.01, 0.1, 1, 10, 100],
+        "volume_alpha": 0.1
+    },
+
+    "random_forest": {
+        "n_estimators": 100,
+        "max_depth": [4, 8, null],
+        "min_samples_leaf": [1, 2]
+    }
+}
