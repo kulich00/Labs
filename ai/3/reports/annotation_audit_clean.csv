@@ -1,0 +1,41 @@
+AuditID,Split,Image,Reason,Objects,MissingObjects,ExtraBoxes,WrongClass,BadBox,Occlusion,Notes,Status
+1,test,construction-192-_jpg.rf.56dd5c4c1396c6ad01be4fbec3bca46f.jpg,Random,4,,,,,,,gallery_reviewed
+2,valid,YouTube_FreeStockFootage_People-wearing-face-mask_Empty-Street_Covid19-D_DbgrvhlGs-720p_mp4-66_jpg.rf.72af13fb1f20520e0d41547037ced88b.jpg,Random,39,,,,,,"Мелкие люди, подробности разметки трудно различить",gallery_reviewed
+3,valid,2009_003991_jpg.rf.c4fadb57b5579062cd4db5463ec3ba74.jpg,Random,4,,,,,,Повседневная сцена вне строительной площадки.,gallery_reviewed
+4,valid,soooo_jpg.rf.5980d39f656b4d62672d2164173455e3.jpg,Random,19,,,,,,,gallery_reviewed
+5,test,IMG_0871_mp4-11_jpg.rf.432092b53ebeb84f4b9b27b40343c9aa.jpg,Random,4,,,,,,"Крупный портрет, условия съёмки отличаются от строительной площадки.",gallery_reviewed
+6,test,youtube-462_jpg.rf.df73aa5089a04b8fbf3adf9d614a6740.jpg,Random,8,,,,,,,gallery_reviewed
+7,valid,ppe_0355_jpg.rf.508753d5b708536eca53de192b927c61.jpg,Random,16,,,,,,Постановочная сцена с демонстрацией СИЗ,gallery_reviewed
+8,valid,IMG_3103_mp4-17_jpg.rf.3223d405c1b3657aa54e170e32c8fe52.jpg,Random,4,,,,,,Визуально близко к кадру 11.,gallery_reviewed
+9,valid,4_jpg.rf.a937c41e1fc4d92e9e1f8c2d9efeb87d.jpg,Random,11,,,,,,,gallery_reviewed
+10,test,RPReplay_Final1667001201_MP4-100_jpg.rf.9a1b50c4301c53b3ae534c6353337df9.jpg,Random,4,,,,,,Близкий кадр к изображению 19,gallery_reviewed
+11,test,IMG_3100_mp4-12_jpg.rf.58849ca6a931c2cfe1b17fb4206d9d82.jpg,Random,4,,,,,,Визуально близко к кадру 8.,gallery_reviewed
+12,valid,2009_002778_jpg.rf.7c8977ed190a2ce4211ef58f66864066.jpg,Random,4,,,,,,"Удалённые объекты, возможная неполнота разметки",gallery_reviewed
+13,test,ka_01181_png_jpg.rf.154ee4ef254eabd62e316be50470c578.jpg,Random,58,,,,,,Большое количество мелких конусов,gallery_reviewed
+14,valid,IMG_9949-1-_mp4-20_jpg.rf.6ff2adfaf91058088d86084475d4d575.jpg,Random,4,,,,,,Крупный портрет вне строительной площадки.,gallery_reviewed
+15,test,000005_jpg.rf.96e9379ccae638140c4a90fc4b700a2b.jpg,Random,8,,,,,,,gallery_reviewed
+16,test,-4405-_png_jpg.rf.82b5c10b2acd1cfaa24259ada8e599fe.jpg,Random,4,,,,,,,gallery_reviewed
+17,test,construction-639-_jpg.rf.7db2168ad99f643f7e3070733387e3bb.jpg,Random,1,,,,,,,gallery_reviewed
+18,valid,00596_jpg.rf.d030c5d98b937d080d75db1c1b269a84.jpg,Random,20,,,,,,,gallery_reviewed
+19,valid,RPReplay_Final1667001201_MP4-454_jpg.rf.74024a799f518f9a6314ed301827eb1b.jpg,Random,4,,,,,,Визуально близко к кадру 10.,gallery_reviewed
+20,test,youtube-472_jpg.rf.e9425ff40c0df2beeef70abbc2324956.jpg,Random,2,,,,,,Обрезанный и перекрытый человек,gallery_reviewed
+21,valid,youtube-836_jpg.rf.df6fc9e569e7b6b850ecb75c37781d10.jpg,Random,6,,,,,,,gallery_reviewed
+22,valid,youtube-392_jpg.rf.7e49e3a8486caaa4e9d82246de93e68e.jpg,Random,3,,,,,,Рабочий частично перекрыт конструкцией,gallery_reviewed
+23,test,construction-1159-_jpg.rf.9f3172102a34edb157b556a73931c831.jpg,Random,1,,,,,,,gallery_reviewed
+24,valid,construction-711-_jpg.rf.50a19be8c0ae3cd1a82cd543a9bb6a14.jpg,Random,1,,,,,,,gallery_reviewed
+25,valid,youtube-260_jpg.rf.76ba0c9fa66318daee5bea72b83b4cc5.jpg,Random,19,,,,,,,gallery_reviewed
+26,valid,Movie-on-10-31-22-at-10_08-AM_mov-6_jpg.rf.344372295a53aaf103587c9714ec98f7.jpg,Random,4,,,,,,,gallery_reviewed
+27,test,777_jpg.rf.92dc6945342410ced7ac93f3dfbff0c5.jpg,Random,7,,,,,,,gallery_reviewed
+28,test,youtube-126_jpg.rf.786824e90daf3276130ca73ca610a8da.jpg,Random,9,,,,,,,gallery_reviewed
+29,valid,class1_206_jpg.rf.3988ff665e55e1cd9dbcd22c87be73d9.jpg,Random,8,,,,,,,gallery_reviewed
+30,valid,ppe_0064_jpg.rf.f019b082d09af2750a81ef5ea3fcbc3e.jpg,Random,4,,,,,,,gallery_reviewed
+31,valid,airport_inside_0090_jpg.rf.663e21100a3c4bc66a41cceba5403e51.jpg,Small object,12,,,,,,,gallery_reviewed
+32,valid,construction-3-_mp4-21_jpg.rf.4fc9ff5afc8387b5c673a424781c527c.jpg,Small object,7,,,,,,,gallery_reviewed
+33,valid,youtube-255_jpg.rf.c5a9f8ed208cb72e1a700ba52dc2fdfa.jpg,Small object,6,,,,,,"Малые объекты, сцена похожа на 39",gallery_reviewed
+34,valid,youtube-277_jpg.rf.1bda1581c28b4f6cccd5eda6b23b94ee.jpg,Small object,12,,,,,,,gallery_reviewed
+35,valid,youtube-342_jpg.rf.d7e55a17800f8d87313d7b6f33256ea9.jpg,Small object,20,,,,,,,gallery_reviewed
+36,valid,youtube-70_jpg.rf.2d5f69c78f062dfc572ccb6ce6bc3c9b.jpg,Small object,7,,,,,,,gallery_reviewed
+37,test,youtube-152_jpg.rf.9147878e3ddda845e58f7d9c041f1338.jpg,Small object,35,,,,,,,gallery_reviewed
+38,test,youtube-213_jpg.rf.da70b1d8cefd3cc9d56e43bb88dfb67d.jpg,Small object,4,,,,,,Сложные условия освещения,gallery_reviewed
+39,test,youtube-237_jpg.rf.d07a927721fe259757237c3706ea22e5.jpg,Small object,15,,,,,,"Малые объекты, сцена похожа на 33",gallery_reviewed
+40,test,youtube-53_jpg.rf.e96f8f81389f4e63a79663095680a617.jpg,Small object,10,,,,,,,gallery_reviewed

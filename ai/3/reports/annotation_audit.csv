@@ -1,0 +1,41 @@
+AuditID,Split,Image,Reason,Objects,MissingObjects,ExtraBoxes,WrongClass,BadBox,Occlusion,Notes,Status
+1,train,image_120_jpg.rf.40fce375a47fcd49ce6150a3fb2aa2a9.jpg,Random,23,,,,,,,pending
+2,train,image_379_jpg.rf.76f16ba57fbf5e06f4a16739bf1b643c.jpg,Random,10,,,,,,,pending
+3,train,construction-142-_jpg.rf.53227c120a3027506c31c03c65563d0b.jpg,Random,15,,,,,,,pending
+4,train,image_829_jpg.rf.cc0e980e8fea6a67f92ba58c85429f98.jpg,Random,2,,,,,,,pending
+5,train,construction-976-_jpg.rf.aa9cd497223593bb3d528673dbeb75f5.jpg,Random,8,,,,,,,pending
+6,train,image_1004_jpg.rf.57bc4c7a8f1d5f7737d9c7dc5827d7f5.jpg,Random,9,,,,,,,pending
+7,train,2008_008364_jpg.rf.6c09ae7ec7500b18c2f9175f7ae996c9.jpg,Random,29,,,,,,,pending
+8,train,helmet999595_jpg.rf.6a6b0da0eaf9935229661a8a938ac91a.jpg,Random,8,,,,,,,pending
+9,train,youtube-571_jpg.rf.9754f45af694d7838cef0e816190018d.jpg,Random,9,,,,,,,pending
+10,train,IMG_0871_mp4-0_jpg.rf.11d5df8c120c11a75e9f69a06f8fff16.jpg,Random,19,,,,,,,pending
+11,train,youtube-228_jpg.rf.29b0901283987da9bd0844bd373c2888.jpg,Random,4,,,,,,,pending
+12,train,youtube-170_jpg.rf.f371d64f8eec000f8c0ea59ab367b71e.jpg,Random,9,,,,,,,pending
+13,train,youtube-492_jpg.rf.c4f35445e16b54f933dc7f2cd5d0804c.jpg,Random,9,,,,,,,pending
+14,train,airport_inside_0550_jpg.rf.d35ed2eaed77cca9c93f3d7c31064003.jpg,Random,4,,,,,,,pending
+15,train,amz_01638_png_jpg.rf.f7e798738c704d161996d8dbfba2a994.jpg,Random,24,,,,,,,pending
+16,train,construction-897-_jpg.rf.71a3bca2df2ced388a3e28c47d6b85e7.jpg,Random,10,,,,,,,pending
+17,train,youtube-362_jpg.rf.cac568e5332482b8b1d7c58abb5c5096.jpg,Random,34,,,,,,,pending
+18,train,video_CDC-YOUTUBE_mp4-50_jpg.rf.cb32d15d49f5f5a43a828b26ef50c6f9.jpg,Random,8,,,,,,,pending
+19,train,IMG_0873_MOV-10_jpg.rf.1ac5cdcd2d574d5619df3c42326276cb.jpg,Random,13,,,,,,,pending
+20,train,youtube-615_jpg.rf.ef4781ab78ef34a83cae9a6c44658dcf.jpg,Random,12,,,,,,,pending
+21,train,class1_235_jpg.rf.eb1beffcf8dccdc39a20bf88e0440788.jpg,Random,16,,,,,,,pending
+22,train,youtube-131_jpg.rf.ff277dc6867c30778ecdb28d1da664c6.jpg,Random,10,,,,,,,pending
+23,train,youtube-18_jpg.rf.f881a0e8125381315c9391d4f03a13da.jpg,Random,7,,,,,,,pending
+24,train,construction-246-_jpg.rf.bded1f9cc77f185a6281e371634a4759.jpg,Random,16,,,,,,,pending
+25,train,IMG_3100_mp4-5_jpg.rf.ccef0f78d59cded299511b43a1b899cc.jpg,Random,11,,,,,,,pending
+26,train,image_833_jpg.rf.a760d2cfd7ae0325593e33a966b49f83.jpg,Random,14,,,,,,,pending
+27,train,amz_02354_png_jpg.rf.05804b93377b6f8d38b6e61553c4c129.jpg,Random,12,,,,,,,pending
+28,valid,youtube-255_jpg.rf.c5a9f8ed208cb72e1a700ba52dc2fdfa.jpg,Random,6,,,,,,,pending
+29,train,image_28_jpg.rf.5362986b509d3f803a13895c369a03e9.jpg,Random,10,,,,,,,pending
+30,train,IMG_3103_mp4-3_jpg.rf.a1a56319f7cc598049380bcf7f10ddfc.jpg,Random,12,,,,,,,pending
+31,train,construction-267-_jpg.rf.222246f7ce5e3109de00144c4f603292.jpg,Small object,25,,,,,,,pending
+32,train,construction-4-_mp4-38_jpg.rf.2e5287c7925dbf5a8ef8422c0e6fee27.jpg,Small object,45,,,,,,,pending
+33,train,ezgif-frame-049_jpg.rf.f3de004784deeeac18a38814323b3355.jpg,Small object,18,,,,,,,pending
+34,train,image_326_jpg.rf.ba69aade4530c10c5c29ebd0f357c225.jpg,Small object,14,,,,,,,pending
+35,train,image_624_jpg.rf.e535adb62ea33ee97c2df2b13113c4f5.jpg,Small object,38,,,,,,,pending
+36,train,IMG_0871_mp4-1_jpg.rf.7f7885aea560be0f8179588784380905.jpg,Small object,54,,,,,,,pending
+37,train,ka_00884_png_jpg.rf.cfbcd01afdb3e6274dc39708b04b125d.jpg,Small object,41,,,,,,,pending
+38,train,maksssksksss710_png_jpg.rf.c3c3d6e4c3e35d2fb1bb19311ba73056.jpg,Small object,65,,,,,,,pending
+39,train,youtube-396_jpg.rf.7501d10509b2c151d5eae679f8e5e5de.jpg,Small object,35,,,,,,,pending
+40,test,ka_01181_png_jpg.rf.154ee4ef254eabd62e316be50470c578.jpg,Small object,58,,,,,,,pending

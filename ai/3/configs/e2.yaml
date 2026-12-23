@@ -1,0 +1,9 @@
+weights: models/yolov8n.pt
+data: configs/ppe.yaml
+epochs: 50
+imgsz: 960
+batch: 4
+seed: 42
+deterministic: true
+device: 0
+workers: 0
