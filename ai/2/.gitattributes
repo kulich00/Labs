@@ -1,0 +1,4 @@
+# Preserve the bytes recorded in the report and the MLflow data_sha256 tag.
+/data/fish_participant.csv text eol=crlf
+*.joblib binary
+*.db binary
